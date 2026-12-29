@@ -1,0 +1,12 @@
+lolos  layanan siap dan menyebut versi model
+lolos  masukan yang sah dijawab
+lolos  nilai di luar batas ditolak (usia 250)
+lolos  kolom yang tidak dikenal ditolak
+lolos  kolom yang kurang ditolak
+lolos  teks pada kolom angka ditolak
+lolos  masukan sama menghasilkan jawaban sama
+lolos  jawaban layanan sama dengan model asli
+lolos  lulus lebih banyak tidak menaikkan risiko (100% kasus)
+lolos  persentil 95 di bawah 100 ms
+
+10 dari 10 pengujian lolos

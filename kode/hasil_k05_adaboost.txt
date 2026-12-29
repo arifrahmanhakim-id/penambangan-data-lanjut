@@ -1,0 +1,10 @@
+putaran   aturan          galat   suara   salah gabungan
+      1   x<=2 maka +1      0.300   0.424           3
+      2   x<=8 maka +1      0.214   0.650           3
+      3   x<=5 maka -1      0.182   0.752           0
+
+label latih yang dibalik   AdaBoost   random forest   (akurasi uji, rata-rata 20 undian)
+                      0%      0.925           0.935
+                     10%      0.882           0.925
+                     20%      0.826           0.889
+                     30%      0.747           0.804

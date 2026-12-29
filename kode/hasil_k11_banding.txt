@@ -1,0 +1,22 @@
+
+O3: 61 titik awal x 12 stasiun x 24 jam
+                                              MAE menurut jarak     bagian
+peramal                          MAE    MASE  jam 1-6  jam 19-24   terbaik
+nilai terakhir                  36.2   1.244     17.1       43.5      0.16
+jam yang sama kemarin           31.4   1.075     26.3       34.0      0.08
+rata-rata per jam, 28 hari      29.8   1.022     25.3       33.5      0.18
+Theta                           27.5   0.941     13.2       36.2      0.08
+LightGBM                        23.7   0.812     13.6       29.6      0.33
+Chronos-Bolt, tanpa dilatih     23.8   0.815     12.0       31.5      0.16
+MASE per kuartal, LightGBM lalu Chronos 0.99/1.04 1.04/1.07 0.63/0.60 0.59/0.53
+
+PM2.5: 61 titik awal x 12 stasiun x 24 jam
+                                              MAE menurut jarak     bagian
+peramal                          MAE    MASE  jam 1-6  jam 19-24   terbaik
+nilai terakhir                  45.2   0.768     25.1       58.8      0.13
+jam yang sama kemarin           59.2   1.006     63.4       59.1      0.08
+rata-rata per jam, 28 hari      60.4   1.025     57.1       67.1      0.26
+Theta                           45.4   0.772     25.7       59.3      0.03
+LightGBM                        40.8   0.693     24.3       54.2      0.26
+Chronos-Bolt, tanpa dilatih     42.8   0.725     24.2       56.1      0.23
+MASE per kuartal, LightGBM lalu Chronos 0.75/0.90 0.43/0.49 0.58/0.59 1.01/0.91

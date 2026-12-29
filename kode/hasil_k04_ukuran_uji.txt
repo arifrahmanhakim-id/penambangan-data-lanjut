@@ -1,0 +1,15 @@
+baris uji   kejadian   ROC-AUC rata-rata   rentang 95% dari 500 undian
+      200         23               0.667   0.551 sampai 0.784
+      500         58               0.672   0.592 sampai 0.748
+     1000        116               0.672   0.617 sampai 0.724
+     2000        233               0.673   0.636 sampai 0.707
+     5000        582               0.671   0.650 sampai 0.690
+    10000       1164               0.672   0.660 sampai 0.683
+
+contoh kecil 600 baris, 72 kejadian; kejadian di setiap lipatan
+acak         4   6   8   6  10   9   8  13   5   3
+berstrata    8   8   7   7   7   7   7   7   7   7
+
+                 simpangan ROC-AUC antar 200 pengulangan
+acak             0.0222
+berstrata        0.0150

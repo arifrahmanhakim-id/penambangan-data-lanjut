@@ -1,0 +1,18 @@
+hari ke depan   tertangkap   presisi   biaya         nilai terakhir         selalu           cakupan          lebar
+            1        0.863     0.583    43.7                   59.8           62.4             0.776             95
+            2        0.918     0.395    65.1                   99.6           62.4             0.795            130
+            3        0.999     0.375    62.5                  116.2           62.4             0.797            140
+            5        1.000     0.376    62.4                  114.8           62.4             0.793            140
+
+peringatan tiga hari sebelumnya berubah pada malam terakhir: 0.444; dicabut 0.444, baru muncul 0.000
+bila keduanya memperingatkan, benar-benar buruk 0.583; bila malam terakhir mencabutnya 0.116
+
+biaya per 100 hari di stasiun baru tanpa riwayat latih
+stasiun            hari buruk          ikut dilatih          stasiun baru           60 hari pertama
+Dongsi                  0.412                  50.3                  46.9                     63.3
+Huairou                 0.292                  39.4                  35.8                     38.3
+Dingling                0.321                  41.6                  40.2                     48.3
+Wanshouxigong           0.404                  48.2                  42.7                     55.0
+Shunyi                  0.348                  37.7                  40.5                     61.7
+Aotizhongxin            0.395                  46.1                  43.9                     73.3
+rata-rata                                      43.9                  41.7

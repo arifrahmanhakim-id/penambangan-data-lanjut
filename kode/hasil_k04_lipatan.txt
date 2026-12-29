@@ -1,0 +1,8 @@
+Setiap baris merangkum 100 contoh berisi 200 kunjungan. Galat = log loss.
+cara              perkiraan  sesungguhnya    bias  simpangan   ms per contoh
+sekali 80/20          0.401         0.380   +0.020     0.135           17
+2 lipatan             0.423         0.380   +0.043     0.075           24
+5 lipatan             0.394         0.380   +0.014     0.059           54
+10 lipatan            0.389         0.380   +0.008     0.054          104
+5 lipatan x 5         0.392         0.380   +0.012     0.054          264
+tinggalkan satu       0.383         0.380   +0.003     0.052         1607

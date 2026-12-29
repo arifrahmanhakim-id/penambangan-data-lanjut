@@ -1,0 +1,5 @@
+latih 26280, uji 8754
+fitur                              galat mutlak rata-rata
+nilai sekarang diulang                 35.5
+rata-rata 13 jam ke belakang           33.7
+rata-rata 13 jam di tengah             18.9

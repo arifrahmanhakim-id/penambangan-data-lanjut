@@ -1,0 +1,20 @@
+penyusun saran             NDCG@10   ragam barang   kemiripan di dalam daftar
+tetangga barang              0.074          0.239                0.101
+faktorisasi matriks          0.084          0.403                0.079
+urutan pasangan (BPR)        0.069          0.500                0.057
+kemiripan nama               0.048          0.619                0.290
+
+bobot skor   NDCG@10   kemiripan di dalam daftar
+       1.0     0.084                0.079
+       0.8     0.083                0.037
+       0.6     0.080                0.015
+       0.4     0.076                0.005
+
+barang uji yang riwayatnya disembunyikan, seolah-olah baru
+peluang barang yang dibeli berperingkat di atas yang tidak
+tetangga barang 0.500, kemiripan nama 0.639
+
+NDCG@10 bila barang yang dibeli hanya dibandingkan dengan 100 barang undian
+terlaris 90 hari         0.181
+tetangga barang          0.222
+faktorisasi matriks      0.241

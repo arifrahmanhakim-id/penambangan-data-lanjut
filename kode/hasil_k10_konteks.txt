@@ -1,0 +1,19 @@
+jam 35052, stasiun 12, suhu -19.9 sampai 41.6 derajat
+300 catatan ditukar dengan suhu enam bulan sebelumnya, pergeseran tengah 23.2 derajat
+
+pembanding                 300 teratas benar   tertangkap pada 1 alarm palsu per 1.000
+seluruh catatan                      0.000                      0.000
+menurut bulan                        0.667                      0.673
+menurut bulan dan jam                0.413                      0.390
+terhadap stasiun lain                0.873                      0.897
+terhadap jam sebelumnya              0.483                      0.400
+bulan-jam dan stasiun lain           0.580                      0.577
+
+besar pergeseran   banyak   tertangkap oleh pembanding stasiun lain
+  0 sampai   5           28          0.214
+  5 sampai  15           54          0.852
+ 15 sampai  25           88          0.989
+ 25 sampai  50          130          1.000
+
+seluruh kota naik 12 derajat selama 24 jam, bagian yang diberi tanda
+terhadap stasiun lain 0.000, menurut bulan dan jam 0.000

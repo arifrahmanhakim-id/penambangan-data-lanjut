@@ -1,0 +1,20 @@
+contoh kecil, bit beda tetangga [0 1 1 0]
+
+gambar 3000, disalin dan diubah 300
+jarak tengah ke gambar asli (dari 64 bit) dan bagian salinan yang ditemukan pada urutan pertama
+perubahan                        rata-rata     beda tetangga         frekuensi
+dimampatkan, mutu 30             2   0.887         3   0.853         2   0.917
+digelapkan 30%                   1   0.940         2   0.913         0   0.970
+diperkecil separuh               0   0.970         1   0.953         0   0.997
+diberi derau                     2   0.920         3   0.903         2   0.917
+tepi dipotong 5%                 6   0.890        10   0.883        12   0.847
+diputar 90 derajat              32   0.000        31   0.000        32   0.000
+dicerminkan                     28   0.017        30   0.010        32   0.000
+
+pasangan gambar berbeda 4,498,500, jarak tengah 32
+ambang jarak   pasangan berbeda yang dianggap sama   mampat   gelap   potong tepi
+           2          0             0.000000       0.527       0.860       0.003
+           6          0             0.000000       0.797       0.933       0.123
+          10         14             0.000003       0.880       0.960       0.473
+          14        167             0.000037       0.910       0.970       0.773
+jenis lahan pada pasangan keliru berjarak 14 atau kurang: laut/danau 77, sungai 47, hutan 36

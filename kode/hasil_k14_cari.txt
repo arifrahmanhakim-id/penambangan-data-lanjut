@@ -1,0 +1,15 @@
+pasal 76, kata tengah 54, terpanjang 298, penggalan 131, pertanyaan 36
+
+cara mencari                 urutan 1  tiga teratas   MRR
+kata (BM25)                     0.444         0.694  0.606
+vektor, satu pasal utuh         0.639         0.806  0.747
+vektor, penggalan 60 kata       0.667         0.861  0.776
+gabungan                        0.583         0.889  0.737
+gabungan + peringkat ulang      0.722         0.917  0.829
+
+posisi pasal yang benar                                       kata  vektor  gabungan
+Apakah perusahaan harus menyimpan catatan kegiatan pemroses      1      17         3
+Berapa lama pemrosesan harus dihentikan setelah izin ditari     12       1         3
+Bolehkah data dikirim ke luar negeri?                            8       1         4
+Apa ancaman hukuman bagi orang yang mengumpulkan data milik      5       1         3
+Bagaimana bentuk persetujuan yang sah?                           5       1         2

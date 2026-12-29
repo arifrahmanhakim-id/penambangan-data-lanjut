@@ -1,0 +1,25 @@
+gambar 3000, uji 1000
+
+gambar latih per jenis       5      20     100     200
+piksel mentah            0.273   0.312   0.354   0.389   (768 angka)
+warna                    0.363   0.442   0.523   0.542   (24 angka)
+arah tepi                0.399   0.474   0.572   0.606   (130 angka)
+warna + arah tepi        0.454   0.565   0.676   0.725   (154 angka)
+DINOv2                   0.758   0.863   0.913   0.935   (384 angka)
+
+kekeliruan tersering, warna + arah tepi
+sungai         dikira jalan raya      24 dari 100
+padang         dikira kebun           21 dari 100
+jalan raya     dikira sungai          18 dari 100
+kebun          dikira padang          17 dari 100
+
+kekeliruan tersering, DINOv2
+kebun          dikira padang           6 dari 100
+jalan raya     dikira sungai           5 dari 100
+ladang         dikira kebun            5 dari 100
+padang         dikira hutan            4 dari 100
+
+pencarian gambar serupa, bagian 5 tetangga terdekat yang sejenis
+piksel mentah          0.320
+warna + arah tepi      0.566
+DINOv2                 0.821

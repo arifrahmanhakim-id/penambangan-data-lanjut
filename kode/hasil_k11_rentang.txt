@@ -1,0 +1,5 @@
+rentang 80%                                         cakupan menurut keadaan
+                       cakupan   lebar   pinball   sangat kotor  jam 1-6  jam 19-24
+LightGBM kuantil         0.688   100.8      9.19          0.646    0.730      0.649
+Chronos-Bolt             0.695   102.0     10.44          0.746    0.797      0.628
+hari sangat kotor 0.119 dari seluruh ramalan

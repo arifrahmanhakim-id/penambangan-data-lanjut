@@ -1,0 +1,19 @@
+mahasiswa 4244, berhenti 0.317, diperingati 30% teratas
+
+kelompok                   n    ber-  diper-   tertang-   salah  presisi  ROC-AUC
+                              henti  ingati     kap    sasaran
+perempuan                2789   0.246   0.226     0.757     0.052    0.827    0.925
+laki-laki                1455   0.452   0.443     0.816     0.135    0.832    0.923
+usia masuk di bawah 21   2415   0.203   0.176     0.674     0.048    0.781    0.903
+usia masuk 21 sampai 29  1125   0.421   0.412     0.819     0.117    0.836    0.927
+usia masuk 30 ke atas     704   0.538   0.547     0.889     0.148    0.875    0.948
+
+kolom jenis kelamin dibuang
+perempuan                2789   0.246   0.233     0.769     0.059    0.811    0.924
+laki-laki                1455   0.452   0.427     0.804     0.118    0.849    0.924
+jenis kelamin ditebak dari kolom lain, ROC-AUC 0.770
+
+ambang dibuat berbeda agar bagian yang tertangkap sama
+perempuan                2789   0.246   0.245     0.786     0.068    0.791    0.925
+laki-laki                1455   0.452   0.404     0.785     0.090    0.878    0.923
+ambang: perempuan 0.307, laki-laki 0.468, semula 0.381

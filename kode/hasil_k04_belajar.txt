@@ -1,0 +1,17 @@
+baris latih   AUC latih   AUC uji   simpangan
+        500       0.997     0.569       0.014
+       1000       1.000     0.590       0.003
+       2000       0.997     0.604       0.012
+       4000       0.965     0.625       0.005
+       8000       0.894     0.645       0.003
+      16000       0.825     0.654       0.005
+      32000       0.771     0.666       0.002
+      59752       0.736     0.672         nan
+kurva dari 5 titik pertama: batas 1.000, pangkat 0.07, taksiran pada 59752 baris 0.688, pada 200000 baris 0.713
+kurva dari 8 titik pertama: batas 0.751, pangkat 0.18, taksiran pada 59752 baris 0.674, pada 200000 baris 0.690
+
+uji permutasi, regresi logistik, lima lipatan, 200 pengacakan
+baris   AUC asli   acak rata-rata   acak 95%   nilai p
+  100      0.644            0.502      0.717     0.174
+  300      0.396            0.507      0.621     0.935
+ 1000      0.535            0.499      0.565     0.174

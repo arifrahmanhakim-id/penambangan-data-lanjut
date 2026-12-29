@@ -1,0 +1,16 @@
+panjang jendela   jarak nada   nada yang terbaca
+     16 milidetik     62.5 Hz   445 Hz
+     64 milidetik     15.6 Hz   439 Hz, 469 Hz
+    256 milidetik      3.9 Hz   439 Hz, 471 Hz
+
+hertz    mel
+  100      150
+  200      283
+ 1000     1000
+ 1100     1064
+ 4000     2146
+ 8000     2840
+
+lebar pita ke-1 95 Hz, ke-20 297 Hz, ke-40 980 Hz
+
+nada 7000 Hz yang direkam pada laju 8000 Hz tanpa penyaring terbaca 1000 Hz

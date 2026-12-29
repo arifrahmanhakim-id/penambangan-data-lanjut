@@ -1,0 +1,22 @@
+contoh kecil: makan 5, makanan 3, minum 4, minuman 2
+langkah   pasangan    banyaknya
+      1   a + n            13
+      2   an + _            10
+      3   m + a             8
+      4   ma + k             8
+      5   u + m             6
+      6   n + um            6
+
+penggabungan   rata-rata potongan per kata
+           0                 5.75
+         500                 2.01
+        2000                 1.52
+        4000                 1.32
+
+kata                      potongan
+pendidikan                pendidikan_
+mempertanggungjawabkan    mem | pert | angg | ung | jaw | ab | kan_
+ketidakpastian            ke | tidak | pas | tian_
+kecerdasan                kec | er | d | asan_
+mengunggah                meng | ungg | ah_
+wkwkwk                    w | k | w | k | w | k_

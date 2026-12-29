@@ -1,0 +1,16 @@
+kunjungan 99343, pasien 69990
+kembali dalam 30 hari pada data uji 2310 dari 19853 (0.116)
+
+tindak lanjut untuk 10% pasien, yaitu 1985 orang
+cara memilih               kasus  presisi  recall  lift
+Undian acak                  234    0.118   0.101  1.01
+Aturan riwayat rawat inap    483    0.243   0.209  2.09
+Regresi logistik             531    0.268   0.230  2.30
+LightGBM                     544    0.274   0.235  2.36
+
+recall menurut kapasitas
+kapasitas  0.05  0.10  0.20  0.30  0.40  0.50  0.75
+Undian acak               0.052 0.101 0.206 0.301 0.400 0.494 0.751
+Aturan riwayat rawat inap 0.121 0.209 0.341 0.461 0.554 0.634 0.808
+Regresi logistik          0.133 0.230 0.376 0.500 0.603 0.688 0.877
+LightGBM                  0.137 0.235 0.394 0.516 0.613 0.705 0.884

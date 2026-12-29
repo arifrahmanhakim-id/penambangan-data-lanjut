@@ -1,0 +1,5 @@
+cara memperkirakan galat          galat mutlak rata-rata
+lipatan acak                           25.7
+lipatan berupa blok waktu              52.2
+latih masa lalu, uji berikutnya        73.2
+kenyataan pada tahun berikutnya        62.5

@@ -1,0 +1,28 @@
+kelompok berisi 5 orang atau lebih 106, seluruh anggotanya bernasib sama 4
+orang di dalam kelompok seragam 27, kelompok dengan 90% atau lebih senasib 12
+
+pertanyaan yang sama diulang, jawaban sebenarnya 150, epsilon 0,5 setiap kali
+banyak pertanyaan   epsilon habis   galat rata-rata dari para penanya
+                1             0.5                 1.98
+               10             5.0                 0.70
+              100            50.0                 0.22
+             1000           500.0                 0.07
+
+bobot latih: perempuan berhenti 1.29, tidak 0.91; laki-laki berhenti 0.70, tidak 1.25
+
+selisih laki-laki dikurangi perempuan
+cara                          ROC-AUC   presisi   selisih        selisih salah
+                                                  tertangkap     sasaran
+tanpa perbaikan                 0.931     0.830          0.059            0.083
+kolom dibuang                   0.929     0.830          0.035            0.059
+data latih ditimbang            0.928     0.832          0.013            0.033
+ambang, tertangkap sama         0.931     0.831         -0.001            0.022
+ambang, salah sasaran sama      0.931     0.828         -0.034            0.000
+
+kecocokan peluang            diramalkan   terjadi
+perempuan  peluang 0.0 sampai 0.3      0.08      0.07
+perempuan  peluang 0.3 sampai 0.7      0.48      0.48
+perempuan  peluang 0.7 sampai 1.0      0.92      0.93
+laki-laki  peluang 0.0 sampai 0.3      0.11      0.12
+laki-laki  peluang 0.3 sampai 0.7      0.46      0.50
+laki-laki  peluang 0.7 sampai 1.0      0.92      0.92

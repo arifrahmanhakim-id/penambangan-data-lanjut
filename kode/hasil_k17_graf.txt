@@ -1,0 +1,17 @@
+barang 1850, tautan 93018, kepadatan 0.0544, tanpa tautan 15
+koefisien pengelompokan 0.322, jaringan acak setara 0.054
+korelasi peringkat dengan banyaknya nota: derajat 0.92, PageRank 0.91, antara 0.85
+
+barang dengan sentralitas antara tertinggi    antara  derajat   nota
+REX CASH+CARRY JUMBO SHOPPER                   0.039      553   1857
+PACK OF 72 RETROSPOT CAKE CASES                0.030      623   2508
+RETROSPOT TEA SET CERAMIC 11 PC                0.026      586   1838
+PAPER CHAIN KIT 50'S CHRISTMAS                 0.025      497   1691
+
+komunitas 11, modularitas 0.284
+jaringan dengan derajat sama dan tautan diacak: modularitas 0.062
+ 488 barang: RED HANGING HEART T-LI; KEY FOB , SHED; HEART OF WICKER LARGE
+ 475 barang: SMALL POPCORN HOLDER; RECIPE BOX PANTRY YELL; REX CASH+CARRY JUMBO S
+ 474 barang: PACK OF 72 RETROSPOT C; PACK OF 60 PINK PAISLE; PACK OF 60 DINOSAUR CA
+ 360 barang: PLASTERS IN TIN VINTAG; PLASTERS IN TIN SPACEB; PLASTERS IN TIN WOODLA
+  10 barang: ABSTRACT CIRCLES SKETC; GARDEN PATH JOURNAL; CHRYSANTHEMUM SKETCHBO

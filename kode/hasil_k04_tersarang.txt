@@ -1,0 +1,6 @@
+Sasaran diundi seperti melempar koin, sehingga ketelitian sesungguhnya 0.5.
+susunan dicoba   dilaporkan dari pemenang   tersarang
+             1                      0.501       0.503
+             5                      0.568       0.499
+            20                      0.624       0.507
+            60                      0.640       0.511

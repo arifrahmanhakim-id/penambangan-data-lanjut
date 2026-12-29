@@ -1,0 +1,22 @@
+kasus masuk ruang intensif 110 dari 1050
+
+kejadian dilihat   kasus tersisa   masuk intensif   ROC-AUC      AP
+               4            1015            0.108     0.528   0.143
+               6             947            0.110     0.530   0.150
+               8             875            0.104     0.583   0.141
+              10             669            0.039     0.590   0.056
+              12             560            0.027     0.659   0.063
+
+kegiatan           kasus   diulang   ulangan rata-rata
+Uji leukosit        1012     0.669             3.3
+Uji CRP             1007     0.687             3.2
+Uji laktat           860     0.200             1.7
+Masuk ruang rawat    800     0.391             1.5
+
+serah terima antarunit 7048, unit 26
+dari   ke   banyak   bagian
+A      C       946    0.134
+A      B       867    0.123
+C      A       863    0.122
+B      A       685    0.097
+B      E       637    0.090

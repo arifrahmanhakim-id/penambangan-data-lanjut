@@ -1,0 +1,16 @@
+baris latih 24456, uji 8594
+kemencengan PM2.5 1.90  setelah akar 0.68  setelah log -0.39
+Box-Cox memilih lambda 0.16, kemencengan -0.04
+
+regresi linear                            MAE    RMSE   rata/nyata
+apa adanya                                48.8    68.7         0.96
+fitur dilogkan                            50.1    69.9         0.94
+fitur dan sasaran dilogkan                48.4    75.6         0.67
+ditambah koreksi rata-rata sisa           47.7    68.6         0.96
+ditambah interaksi dan kuadrat            43.8    63.8         0.99
+
+boosting                                  MAE    RMSE   rata/nyata
+apa adanya                                41.9    60.6         1.01
+fitur dilogkan                            41.9    60.6         1.01
+sasaran dilogkan                          41.3    64.4         0.80
+galat mutlak sebagai kerugian             40.5    61.0         0.91

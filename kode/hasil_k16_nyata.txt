@@ -1,0 +1,18 @@
+modularitas tertinggi pada jaringan tanpa kelompok sama sekali, 500 simpul
+derajat rata-rata   modularitas   banyak komunitas
+                3         0.623               17.4
+                6         0.396               12.6
+               12         0.255               10.0
+               24         0.170               10.2
+
+cincin kelompok kecil berisi 5 orang yang saling mengenal
+banyak kelompok   ditemukan   Q temuan   Q kelompok asli   ditemukan bila resolusi 4
+             10          10      0.809             0.809                   10
+             20          20      0.859             0.859                   20
+             40          24      0.900             0.884                   40
+             80          36      0.930             0.897                   80
+
+inti jaringan GitHub, sedikitnya 10 hubungan: 10710 orang, 186065 tautan
+modularitas asli 0.422, jaringan acak berderajat sama 0.138 (simpangan 0.0025), z = 111
+kecocokan antara enam undian: rata-rata 0.668, terendah 0.538
+pasangan yang selalu sekelompok atau selalu terpisah 0.788; di antara yang bertautan 0.699

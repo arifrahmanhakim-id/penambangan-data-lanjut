@@ -1,0 +1,11 @@
+teks latih 500, teks uji 400, panjang vektor 384
+
+contoh berlabel    hitungan kata   embedding      (F1 makro, rata-rata 10 undian)
+30                         0.410       0.663
+100                        0.556       0.810
+250                        0.664       0.838
+500                        0.729       0.865
+
+kemiripan kosinus                                          hitungan kata  embedding
+pelayanannya cepat dan ramah / stafnya sigap melayani               0.00       0.90
+pelayanannya cepat dan ramah / makanannya hambar                    0.00       0.82

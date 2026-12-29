@@ -1,0 +1,17 @@
+kelengkapan {'PM2.5': 0.9792, 'PM10': 0.9847, 'SO2': 0.9786, 'NO2': 0.9712, 'CO': 0.9508, 'O3': 0.9684, 'TEMP': 0.9991, 'PRES': 0.9991, 'DEWP': 0.999, 'RAIN': 0.9991, 'WSPM': 0.9992}
+baris lengkap di semua pengukuran 0.9116
+perkiraan bila kekosongan saling bebas 0.8400
+pasangan stasiun dan waktu yang unik 1.0000
+jam per stasiun 35064 sampai 35064, seharusnya 35064
+
+pemeriksaan                          baris   bagian
+PM2.5 melebihi PM10                  21312  0.05065
+PM2.5 melebihi PM10 lebih dari 10%   17037  0.04049
+titik embun di atas suhu                 0  0.00000
+PM10 tepat di batas alat 999             3  0.00001
+O3 di atas 500                          18  0.00004
+PM10 sama 12 jam atau lebih            520  0.00124
+
+stasiun paling tidak lengkap untuk CO [('Dongsi', 0.9786105407255304, 0.9088238649326945), ('Shunyi', 0.9739618982432124, 0.9378850102669405)]
+celah PM2.5: 2837, sepanjang satu jam 0.583, terpanjang 343 jam
+jam kosong yang berada dalam celah 24 jam atau lebih 0.292

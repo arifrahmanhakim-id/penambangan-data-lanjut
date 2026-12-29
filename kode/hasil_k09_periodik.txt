@@ -1,0 +1,11 @@
+pembeli dengan tujuh hari belanja atau lebih 1399
+koefisien variasi: teratur (<0,5) 0.152, sedang 0.648, tidak teratur (>=1) 0.199
+pembanding, selang acak eksponensial: teratur 0.027
+
+selang umum 23 hari
+menebak selang berikutnya, galat mutlak tengah (hari)
+pembeli                 banyak   selang umum   selang sendiri
+semua                     1399          19.0             21.5
+teratur, cv < 0,5          239          23.0             21.5
+cv 0,5 sampai 1            917          19.0             23.0
+cv 1 atau lebih            243          17.0             18.0

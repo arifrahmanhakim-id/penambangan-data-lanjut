@@ -1,0 +1,6 @@
+PM2.5 dan PM10 dikosongkan, tidak konsisten      17037
+PM10 dikosongkan, alat macet                        90
+nilai kosong yang diisi                          54481
+nilai kosong yang dibiarkan                      51888
+baris 420768, kolom 15, ukuran 7.1 MB
+dijalankan ulang menghasilkan isi yang sama: True

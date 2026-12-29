@@ -1,0 +1,25 @@
+contoh kecil {'A': 9.0, 'B': 5.0, 'C': 0.0} jumlah 14.0
+selisih terbesar jumlah SHAP dan skor 2.5e-15
+nilai dasar -2.22, peluang dasar 0.098
+
+kolom terbesar menurut rata-rata |SHAP|
+number_inpatient           0.273
+discharge_disposition_id   0.207
+medical_specialty          0.107
+number_diagnoses           0.069
+diag_1                     0.069
+age                        0.052
+
+satu pasien, peluang 0.327, skor -0.72
+number_inpatient           = 4            +1.05
+number_emergency           = 1            +0.17
+discharge_disposition_id   = 1            -0.09
+age                        = [30-40)      +0.08
+medical_specialty          = nan          +0.07
+kolom lain                                +0.22
+
+kolom                            |SHAP|   penurunan ROC-AUC
+number_inpatient sendirian       0.273        0.066
+number_inpatient dengan kembaran 0.121        0.013
+kembarannya                      0.163        0.024
+keduanya diacak bersama                       0.067

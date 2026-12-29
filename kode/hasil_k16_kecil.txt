@@ -1,0 +1,15 @@
+orang 34, tautan 78, kepadatan 0.139, jarak rata-rata 2.41, diameter 5
+koefisien pengelompokan rata-rata 0.571, transitivitas 0.256
+
+orang   derajat   antara   kedekatan   eigenvektor   kendala
+1            16    0.438       0.569         0.355     0.155
+34           17    0.304       0.550         0.373     0.156
+33           12    0.145       0.516         0.309     0.249
+3            10    0.144       0.559         0.317     0.185
+32            6    0.138       0.541         0.191     0.245
+9             5    0.056       0.516         0.227     0.304
+2             9    0.054       0.485         0.266     0.280
+
+Girvan-Newman: ukuran [15, 19], cocok dengan perpecahan nyata 32 dari 34
+Belah spektral: ukuran [15, 19], cocok 32 dari 34
+Louvain: 4 komunitas, modularitas 0.419; dua kubu nyata 0.358

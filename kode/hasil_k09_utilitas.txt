@@ -1,0 +1,14 @@
+contoh kecil {'laptop': 1800, 'buku + laptop': 960, 'laptop + pena': 910}
+
+nota 36594, nilai seluruhnya 17.07 juta pound, batas 51,206 pound
+barang 4619, kumpulan yang lolos TWU: satu 2161, dua 45250, tiga 142111
+ditemukan menurut panjang {1: 24, 2: 16, 3: 6}
+dari 20 barang tersering, 7 juga termasuk 20 barang bernilai tertinggi
+
+kumpulan dua barang atau lebih                                     pound  nota
+JUMBO BAG RED RETR + JUMBO BAG STRAWBER                          104,296   952
+JUMBO BAG PINK POL + JUMBO BAG RED RETR                           94,698  1064
+RED HANGING HEART  + WHITE HANGING HEAR                           91,550  1155
+JUMBO BAG PINK POL + JUMBO BAG RED RETR + JUMBO BAG STRAWBER      78,014   482
+JUMBO BAG RED RETR + JUMBO  BAG BAROQUE                           73,863   804
+REGENCY CAKESTAND  + ROSES REGENCY TEAC                           70,703   588

@@ -1,0 +1,26 @@
+banyak pohon   ROC-AUC validasi
+           1              0.578
+           5              0.621
+          20              0.645
+          50              0.656
+         100              0.658
+         200              0.658
+         400              0.660
+
+luar kantong 0.663, validasi 0.660, latih 0.879
+
+kolom per cabang   korelasi antarpohon   ROC-AUC satu pohon   ROC-AUC hutan 100
+               1                 0.058                0.531               0.642
+               3                 0.178                0.567               0.654
+               6                 0.187                0.570               0.658
+              15                 0.208                0.573               0.657
+              46                 0.228                0.571               0.654
+
+kolom                      urutan menurut Gini   urutan menurut pengacakan
+derau                                     1                        44
+num_lab_procedures                        2                        13
+num_medications                           3                        15
+time_in_hospital                          4                         7
+medical_specialty                         5                        12
+age                                       6                         4
+number_inpatient                          7                         1

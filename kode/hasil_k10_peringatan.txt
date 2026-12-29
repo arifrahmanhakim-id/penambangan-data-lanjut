@@ -1,0 +1,12 @@
+aturan                             peringatan  palsu/minggu  gangguan  jeda (jam)
+setiap jendela di atas ambang            2962         111.1         4         0.1
+digabung bila berjarak < 6 jam            108           5.8         4         0.1
+bertahan 30 menit, digabung                26           1.2         4         0.3
+bertahan 60 menit, digabung                19           0.8         4         0.7
+bertahan 2 jam, digabung                   11           0.4         4         1.5
+
+kuantil ambang   bagian tertangkap   gangguan   jendela palsu/minggu
+0.98                         0.994          4               120.4
+0.99                         0.992          4               113.8
+0.995                        0.991          4               111.1
+0.999                        0.016          2                 3.5

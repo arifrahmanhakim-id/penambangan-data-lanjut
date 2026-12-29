@@ -1,0 +1,8 @@
+indeks Rand yang disesuaikan, 1 berarti pengelompokan tepat
+bentuk                    k-means     GMM   HDBSCAN   dianggap derau
+bulat                       0.995   0.995     0.923        0.050
+lonjong                     0.267   0.985     0.344        0.420
+bulan sabit                 0.246   0.258     0.983        0.008
+bulan sabit dan derau       0.233   0.219     0.982        0.115
+
+GMM pada bentuk lonjong, titik awal k-means, 5 percobaan: 0.563

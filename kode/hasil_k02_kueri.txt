@@ -1,0 +1,10 @@
+baris 10098432
+PROJECT 3/15 COLUMNS
+SELECTION: col("waktu") >= 2016-01-01 00:00:00
+
+cara                       detik  kali lebih cepat
+Polars, CSV dibaca utuh    11.87        1
+Polars, Parquet malas       0.19       62
+DuckDB, Parquet             0.25       47
+hasil ketiga cara sama: True
+tertinggi [('Dongsi', 83.5), ('Wanshouxigong', 82.5)] terendah ('Dingling', 61.0)

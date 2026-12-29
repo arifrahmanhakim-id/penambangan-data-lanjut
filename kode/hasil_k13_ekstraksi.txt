@@ -1,0 +1,14 @@
+cara             JSON sah  sentimen sah  sentimen benar  bukti ada  detik/teks
+perintah saja        0.96          0.96            0.70       0.65         9.9
+dengan skema         1.00          1.00            0.76       0.65         6.4
+
+sebenarnya    dijawab positive   neutral   negative
+positive                    30         3          0
+neutral                     14        13          4
+negative                     2         1         33
+
+contoh bukti yang tidak ada di teks
+teks : Dekat dengan hotel saya menginap, hanya ditempuh jalan kaki, di sini banya
+bukti: ditempuh jalan kaki, banyak pilihan makanan, tempat luas, menyenangkan
+teks : Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih
+bukti: kangkungnya lumayan, kepiting saus padangnya mengecewakan, kepiting yang k

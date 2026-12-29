@@ -1,0 +1,18 @@
+peluang diteruskan   dimulai 1 orang acak: rata-rata   menyebar luas (>1%)
+             0.002                                 1                  0.00
+             0.005                                 1                  0.00
+             0.010                                17                  0.02
+             0.020                               286                  0.08
+             0.050                              2478                  0.25
+ambang kasar <k>/(<k^2>-<k>) = 0.0023
+
+rata-rata orang yang tahu, peluang 0.005   10 orang pertama   100 orang pertama
+acak                                                     16                 149
+teman dari orang acak                                    15                 385
+derajat tertinggi                                       243                 620
+PageRank tertinggi                                      244                 615
+inti terdalam                                            62                 406
+derajat, tidak berteman                                 173                 427
+
+orang baru di setiap langkah, peluang 0.02:
+10 677 401 751 609 489 283 161 80 40 19 10

@@ -1,0 +1,19 @@
+data acak, 100 baris dan 5000 kolom, rata-rata 20 ulangan
+akurasi, fitur dipilih sebelum data dibagi 0.88
+akurasi, fitur dipilih di setiap lipatan   0.49
+
+kolom terpenting (penurunan ROC-AUC bila diacak), batas kolom acak 0.0002
+number_inpatient           0.0684
+discharge_disposition_id   0.0509
+medical_specialty          0.0063
+diag_1                     0.0046
+number_emergency           0.0036
+number_diagnoses           0.0017
+num_lab_procedures         0.0016
+diag_3                     0.0014
+pemakaian kolom acak menurut hitungan percabangan: peringkat terbaik 2 dari 50
+
+kolom asli 45, disimpan 17
+semua kolom asli    45 kolom, ROC-AUC 0.672
+kolom terpilih      17 kolom, ROC-AUC 0.670
+lima teratas         5 kolom, ROC-AUC 0.660

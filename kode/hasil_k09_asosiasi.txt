@@ -1,0 +1,25 @@
+contoh kecil, sedikitnya 3 nota: roti 4, susu 4, selai 3, roti+selai 3, roti+susu 3
+
+nota 36594, dukungan minimum 1% atau 365 nota, 6 detik
+panjang   calon diperiksa   sering
+      1              4619      565
+      2            159330      261
+      3               252       52
+      4                36        0
+kumpulan sering 878, tertutup 878, maksimal 653
+
+aturan dengan keyakinan 0,3 atau lebih: 510
+angkat menurut kelompok: 0% 2.3, 25% 8.5, 50% 10.6, 75% 16.0, 100% 54.7
+
+angkat terkecil                                        dukungan  keyakinan  angkat
+HAND OVER THE CHOCOLATE  -> WHITE HANGING HEART T-LIG     0.011       0.30     2.3
+HEART OF WICKER SMALL    -> WHITE HANGING HEART T-LIG     0.016       0.32     2.4
+HOME BUILDING BLOCK WORD -> WHITE HANGING HEART T-LIG     0.016       0.32     2.4
+
+angkat terbesar                                        dukungan  keyakinan  angkat
+POPPY'S PLAYHOUSE BEDROO -> POPPY'S PLAYHOUSE LIVINGR     0.010       0.69    54.7
+POPPY'S PLAYHOUSE LIVING -> POPPY'S PLAYHOUSE BEDROOM     0.010       0.83    54.7
+POPPY'S PLAYHOUSE KITCHE -> POPPY'S PLAYHOUSE LIVINGR     0.011       0.66    52.7
+
+aturan dari tahun pertama 591, bagian kirinya masih muncul di 50 nota tahun kedua 591
+keyakinan rata-rata tahun pertama 0.50, tahun kedua 0.48; turun lebih dari separuh 0.01

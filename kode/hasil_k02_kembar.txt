@@ -1,0 +1,25 @@
+jarak WHITE HEART ke WHTE HEARTS 2
+nama berbeda 3587, kode 3227, pasangan mungkin 6,431,491, pasangan sekode 382
+
+batas kekerapan potongan   calon    pasangan sekode yang tersisa
+                      10   11,044                        0.385
+                      30   95,200                        0.796
+                     100  620,886                        0.987
+
+membandingkan 620,886 calon
+ukuran                  ambang   presisi   recall     F1
+potongan tiga huruf       0.72     0.327    0.419  0.367
+jarak sunting             0.90     0.253    0.220  0.235
+sunting, kata diurutkan   0.88     0.274    0.243  0.258
+
+pasangan paling mirip yang kodenya berbeda
+1.00  BLUE PATCH PURSE PINK HEART          | PINK PATCH PURSE BLUE HEART
+1.00  PINK PATCH PENCIL CASE BLUE HEART    | BLUE PATCH PENCIL CASE PINK HEART
+1.00  FOLDING UMBRELLA RED WHITE SPOT      | FOLDING UMBRELLA WHITE RED SPOT
+1.00  FOLDING UMBRELLA RED WHITE POLKADOT  | FOLDING UMBRELLA WHITE RED POLKADOT
+pasangan sekode yang paling berbeda
+0.12  BIG POLKADOT MUG                     | SPOTS MUG
+0.16  DOILEY BISCUIT TIN                   | STORAGE TIN VINTAGE DOILY
+0.17  POLKADOT MUG PINK                    | SPOTS DESIGN MUG W PINK INSIDE
+0.24  POLKADOT RAIN HAT                    | RAIN HAT WITH RED SPOTS
+nama yang sama persis dipakai lebih dari satu kode 24

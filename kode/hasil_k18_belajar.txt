@@ -1,0 +1,20 @@
+saran untuk 2.000 keranjang        barang tersembunyi masuk sepuluh teratas
+terlaris                                          0.033
+satu barang terakhir                              0.112
+seluruh isi keranjang                             0.293
+seluruh isi, peluang lanjutan                      0.202
+
+20000 tampilan, sepuluh barang, peluang klik 0,02 sampai 0,06
+cara memilih                       klik   persentil 10   tampilan barang terbaik
+diundi rata                         748            716                      0.10
+selalu yang terbaik sejauh ini      937            715                      0.26
+10% diundi                         1065            930                      0.58
+batas atas (UCB)                   1034            973                      0.58
+Thompson                           1076           1019                      0.66
+
+laju klik aturan baru yang sebenarnya 0.0780
+taksiran dari 5.000 catatan aturan lama   rata-rata   simpangan
+laju klik aturan lama                        0.0311      0.0025
+rata-rata per barang                         0.0300      0.0025
+dibobot kebalikan peluang                    0.0785      0.0108
+dibobot dan diseragamkan                     0.0784      0.0104

@@ -1,0 +1,7 @@
+data uji                     kolom           ROC-AUC pembeda   kolom paling membedakan
+diundi acak        semua                             0.500   TEMP, NO2, WSPM
+diundi acak        tanpa penanda waktu               0.507   NO2, TEMP, PRES
+tahun terakhir     semua                             1.000   nomor, hari, NO2
+tahun terakhir     tanpa penanda waktu               0.770   O3, DEWP, NO2
+musim panas saja   semua                             1.000   hari, DEWP, PRES
+musim panas saja   tanpa penanda waktu               0.992   DEWP, PRES, TEMP

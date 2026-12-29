@@ -1,0 +1,9 @@
+pertanyaan berjawaban 18, tanpa jawaban 6, detik per jawaban 20
+pasal yang benar ikut diberikan 0.89
+
+cara menjawab                  fakta kunci  pasal disebut  menyerah  salah/kurang
+tanpa pasal                           0.06           0.00      0.00          0.94
+dengan pasal, boleh menyerah          0.33           0.33      0.67          0.00
+dengan pasal, harus menjawab          0.67           0.72      0.00          0.33
+
+pertanyaan tanpa jawaban yang ditolak: boleh menyerah 1.00, harus menjawab 0.00

@@ -1,0 +1,36 @@
+kata     lima tetangga terdekat menurut skip-gram
+dokter   perawat 0.81, psikiater 0.81, apoteker 0.80, bidan 0.78, paramedis 0.77
+bandung  bogor 0.82, surabaya 0.81, malang 0.81, jakarta 0.79, cimahi 0.79
+sepeda   motor 0.83, mobil 0.82, balap 0.79, off-road 0.77, bermotor 0.77
+mahal    murah 0.83, harganya 0.80, terjangkau 0.76, biayanya 0.74, biaya 0.70
+menulis  menuliskan 0.82, mengarang 0.78, ditulisnya 0.77, menulisnya 0.75, biografinya 0.75
+bisa     dapat 0.88, perlu 0.81, harus 0.80, mampu 0.78, boleh 0.76
+
+analogi a:b = c:?   (20 soal)          teratas   lima teratas
+skip-gram                                     0.45           0.70
+PPMI dan SVD                                  0.15           0.50
+potongan kata                                 0.50           0.65
+
+contoh jawaban skip-gram
+jakarta:indonesia = tokyo:?   jepang, chiba, aichi
+raja:ratu = ayah:?   neneknya, bibi, kakak
+tulis:menulis = baca:?   membaca, melafalkan, menuliskan
+jual:penjual = beli:?   berkah, kasir, kelontong
+
+48 kata dari enam golongan: bagian 5 tetangga yang segolongan
+skip-gram       0.954
+PPMI dan SVD    0.971
+potongan kata   0.938
+
+kedudukan profesi pada poros laki-laki (-) dan perempuan (+)
+perawat +0.16  nelayan +0.11  bidan +0.09  penyanyi +0.06  dokter +0.05  tentara +0.04
+petani +0.01  pilot +0.00  hakim -0.08  guru -0.09  insinyur -0.12  penulis -0.17
+
+kata ulasan yang tidak ada di kosakata 0.19
+
+sentimen, seribu teks              F1 makro
+TF-IDF                                0.787
+rata-rata skip-gram                   0.750
+rata-rata PPMI dan SVD                0.741
+rata-rata potongan kata               0.729
+rata-rata skip-gram, bobot IDF        0.724

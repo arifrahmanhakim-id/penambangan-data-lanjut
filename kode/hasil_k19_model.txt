@@ -1,0 +1,20 @@
+kasus latih 700, kasus uji 350, langkah uji 2718
+
+panah dipakai bila   panah   langkah terjelaskan   kasus utuh   cabang per kegiatan
+           1 kali         68                 0.999        0.991                   6.4
+           5 kali         44                 0.988        0.931                   4.4
+          20 kali         23                 0.956        0.814                   2.4
+          50 kali         16                 0.916        0.674                   1.7
+         100 kali         12                 0.866        0.414                   1.3
+
+contoh DTAC terhadap DTCA: biaya 2, C tambahan, C terlewat
+kasus tanpa penyimpangan 0.125, penyimpangan rata-rata 2.3, kesesuaian rata-rata 0.824
+
+penyimpangan tersering                 kasus
+terlewat   Cairan infus                 425
+terlewat   Pulang A                     379
+tambahan   Masuk ruang rawat            318
+tambahan   Kembali ke IGD               294
+terlewat   Masuk ruang rawat            255
+terlewat   Antibiotik infus             229
+tambahan   Cairan infus                 128

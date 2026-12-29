@@ -1,0 +1,5 @@
+keadaan                         PSI  pada kolom   di luar batas  diperingati    AP
+normal                         0.01  beasiswa             0.000        0.299 0.869
+skala nilai masuk berubah      5.93  nilai_masuk          0.100        0.292 0.869
+nilai semester 2 terisi nol    0.30  lulus_2              0.000        0.502 0.671
+status biaya terbalik          3.03  biaya_lunas          0.000        0.617 0.747

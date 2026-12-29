@@ -1,0 +1,14 @@
+orang 569, keterangan 2152, disembunyikan 211: pasangan 40, saudara 42, orang tua dari 73, kakek/nenek dari 56
+
+bagian jawaban benar pada urutan pertama
+model        semua   MRR   pasangan   saudara   orang tua dari   kakek/nenek dari
+TransE       0.621 0.709      0.200     0.548            0.685              0.893
+DistMult     0.592 0.678      0.225     0.667            0.521              0.893
+ComplEx      0.649 0.731      0.200     0.571            0.740              0.911
+
+aturan orang tua dari orang tua: menjawab 0.875 hubungan kakek/nenek yang disembunyikan
+panjang vektor hubungan TransE  pasangan 0.19, saudara 0.19, orang tua dari 0.34, kakek/nenek dari 0.45
+arah yang dibalik dianggap benar (skor balik >= skor asli)
+TransE     orang tua dari 0.000
+DistMult   orang tua dari 0.693
+ComplEx    orang tua dari 0.000

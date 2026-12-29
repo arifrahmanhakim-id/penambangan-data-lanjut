@@ -1,0 +1,7 @@
+latih 26113, uji 8760
+fitur regresi linear               kolom   galat   R2
+jam dan hari sebagai angka             2    40.2  0.107
+siklus sinus dan kosinus               6    29.8  0.481
+24 kolom jam + siklus tahunan         26    29.8  0.481
+siklus + cuaca                        10    27.7  0.555
+siklus + cuaca + masa lalu            13    24.6  0.626

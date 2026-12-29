@@ -1,0 +1,3 @@
+{"waktu": "2026-12-28T15:27:48+00:00", "nama": "regresi logistik", "data": "d4ad13847dcd", "sklearn": "1.10.0", "ap": 0.8676765934044579, "auc": 0.9080182027945135, "berkas": "regresi_logistik.joblib", "ms": 4.904491000052076}
+{"waktu": "2026-12-28T15:27:48+00:00", "nama": "LightGBM kecil", "data": "d4ad13847dcd", "sklearn": "1.10.0", "ap": 0.8695752522962349, "auc": 0.909925009614152, "berkas": "LightGBM_kecil.joblib", "ms": 3.101721999992151}
+{"waktu": "2026-12-28T15:27:52+00:00", "nama": "LightGBM besar", "data": "d4ad13847dcd", "sklearn": "1.10.0", "ap": 0.838414751428912, "auc": 0.8948019484681451, "berkas": "LightGBM_besar.joblib", "ms": 3.9860220000264235}

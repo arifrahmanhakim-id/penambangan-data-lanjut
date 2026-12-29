@@ -1,0 +1,8 @@
+peta dengan                 HDBSCAN di               tetangga   korelasi
+data        tetangga   ruang asli    peta UMAP    terjaga      jarak
+derau acak        5     0 klaster   11 klaster      0.947      0.321
+derau acak       15     0 klaster   10 klaster      0.932      0.331
+derau acak      100     0 klaster    8 klaster      0.892      0.330
+mahasiswa         5     3 klaster   10 klaster      0.974      0.485
+mahasiswa        15     3 klaster    2 klaster      0.975      0.643
+mahasiswa       100     3 klaster    2 klaster      0.963      0.724

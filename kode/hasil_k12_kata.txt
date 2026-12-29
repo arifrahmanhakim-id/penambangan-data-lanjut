@@ -1,0 +1,21 @@
+kata 6413209, kosakata 248514, muncul sekali 0.528
+
+urutan   kata         banyaknya   urutan x bagian
+     1   dan             171820             0.027
+     2   yang            165193             0.052
+     3   di              125421             0.059
+    10   tahun            43840             0.068
+   100   tinggi            5701             0.089
+  1000   love               851             0.133
+ 10000   kapolda             59             0.092
+
+kemiringan log-log urutan 10 sampai 10000: -1.06
+
+kata dibaca   kosakata
+      10000       2620
+     100000      16821
+    1000000      74624
+    6413209     248514
+pangkat Heaps 0.70
+
+bagian teks yang dicakup oleh 100, 1000, 10000 kata tersering: 0.30 0.57 0.84

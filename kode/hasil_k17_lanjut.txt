@@ -1,0 +1,29 @@
+inti ke-   simpul   pembelajaran mesin   derajat terkecil di dalamnya
+1           37700                0.258                    1
+5           20491                0.197                    5
+10          10710                0.148                   10
+20           3661                0.076                   20
+34            360                0.014                   34
+di antara 100 simpul berderajat terbesar, di dalam inti terdalam: 86
+
+benih ALARM CLOCK BAKELIKE RED: 200 barang, konduktansi 0.66
+    ALARM CLOCK BAKELIKE RED
+    MINT DINER WALL CLOCK
+    SOAP DISH BROCANTE
+    ALARM CLOCK BAKELIKE CHOCOLATE
+    GUMBALL MAGAZINE RACK
+
+benih PAPER CHAIN KIT 50'S CHRISTMAS: 200 barang, konduktansi 0.67
+    PAPER CHAIN KIT 50'S CHRISTMAS
+    WHITE CHRISTMAS GARLAND STARS TREES
+    STAR PORTABLE TABLE LIGHT
+    SET 8 CANDLES VINTAGE DOILY
+    GLITTER STAR GARLAND WITH BELLS
+
+ROC-AUC dengan 5% simpul berlabel
+tautan sesama jenis   penyebaran biasa   tanda dipelajari
+0.9                              0.978              0.978
+0.7                              0.698              0.698
+0.5                              0.497              0.501
+0.3                              0.437              0.713
+0.1                              0.425              0.977

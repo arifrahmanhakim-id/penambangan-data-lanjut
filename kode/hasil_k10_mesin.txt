@@ -1,0 +1,15 @@
+jendela latih 10668, penentu ambang 4079, uji 35868
+jendela di dalam gangguan 994, bagian dari masa uji 0.028
+minggu normal pada masa uji 17.3, komponen PCA 5
+
+pendeteksi               ROC-AUC     AP   gangguan   bagian      alarm palsu
+                                          terdeteksi  tertangkap  per minggu
+skor z terbesar           0.986   0.551        4         0.957         67.1
+PCA, galat susun ulang    0.984   0.437        4         0.991        114.3
+Isolation Forest          0.985   0.465        4         0.722         32.9
+LOF                       0.985   0.498        4         0.966        125.6
+autoencoder               0.983   0.429        4         0.991        139.3
+gangguan 1: 287 jendela, DV_pressure (19.4), COMP (4.5), DV_eletric (4.5)
+gangguan 2: 79 jendela, DV_pressure (19.4), COMP (4.4), DV_eletric (4.4)
+gangguan 3: 573 jendela, DV_pressure (19.7), COMP (4.5), DV_eletric (4.5)
+gangguan 4: 55 jendela, LPS (6.6), COMP (4.4), DV_eletric (4.3)

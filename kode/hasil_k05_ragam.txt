@@ -1,0 +1,8 @@
+Fungsi Friedman, 200 baris latih, 60 contoh latih yang berbeda, ragam derau 1.0
+model                      bias^2   ragam   galat total
+regresi linear               5.26    0.46         6.71
+pohon dangkal (2)            9.39    5.06        15.45
+pohon penuh                  3.17    8.82        13.00
+bagging 100 pohon            3.62    1.26         5.88
+random forest 100            4.23    0.90         6.12
+boosting 200 x dalam 2       1.38    1.26         3.63

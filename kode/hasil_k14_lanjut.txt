@@ -1,0 +1,19 @@
+selisih MRR terhadap pencarian kata   rata-rata   selang 95%
+vektor, satu pasal utuh                   0.141   [-0.006; 0.285]
+vektor, penggalan 60 kata                 0.169   [0.042; 0.298]
+gabungan                                  0.130   [0.047; 0.217]
+gabungan + peringkat ulang                0.222   [0.105; 0.342]
+peringkat ulang terhadap penggalan        0.053   [-0.046; 0.159]
+
+36 pertanyaan berjawaban, 6 tanpa jawaban
+bila 90% pertanyaan berjawaban diloloskan
+skor sebagai tanda         ROC-AUC   tanpa jawaban ditolak
+BM25 tertinggi               0.861                 0.67
+kosinus tertinggi            0.926                 0.67
+pemeringkat ulang tertinggi  0.935                 0.83
+
+vektor 20000, setiap simpul ditautkan ke 12 tetangga dan 4 simpul undian
+lebar pencarian   vektor diperiksa   bagian   sepuluh teratas ditemukan
+10                             355    0.018                0.990
+40                             831    0.042                1.000
+160                           2416    0.121                1.000

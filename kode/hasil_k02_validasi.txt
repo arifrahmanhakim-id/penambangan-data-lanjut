@@ -1,0 +1,9 @@
+data asli                        lolos
+suhu dalam Fahrenheit            ditolak pada TEMP
+kode -999 untuk nilai kosong     ditolak pada PM2.5
+satu hari terkirim dua kali      ditolak pada station+waktu
+PM10 terbaca sebagai teks        ditolak pada PM10
+suhu tertukar dengan tekanan     ditolak pada PRES, TEMP
+PM2.5 bergeser naik 30%          lolos
+
+median PM2.5 semula 61, sesudah bergeser 79

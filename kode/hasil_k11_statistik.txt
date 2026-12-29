@@ -1,0 +1,23 @@
+hari latih 1096, hari uji 365
+
+deret                      nilai p ADF   nilai p KPSS
+log PM2,5 harian                 0.000          0.010
+jalan acak                       0.216          0.010
+jalan acak, diselisihkan         0.000          0.100
+
+jarak (hari)              1      2      3      4      7
+autokorelasi           0.49   0.11  -0.03  -0.03   0.00
+autokorelasi parsial   0.49  -0.18  -0.01   0.02  -0.01
+batas kebetulan +-0.06
+
+model              AIC   p Ljung-Box   galat 1 hari   galat 3 hari
+nilai terakhir                            0.653        0.900
+rata-rata latih                           0.721        0.680
+ARIMA(0,1,1)     2903.5         0.000        0.670        0.848
+ARIMA(1,0,0)     2632.9         0.000        0.612        0.668
+ARIMA(3,0,0)     2602.1         0.155        0.601        0.683
+ARIMA(1,0,1)     2605.4         0.060        0.602        0.675
+ARIMA(2,0,2)     2603.6         0.120        0.602        0.684
+ARIMA(6,0,6)     2597.1         0.997        0.625        0.744
+
+ARIMA(1,0,1): rata-rata 4.086, phi 0.289, theta 0.285, ragam 0.626

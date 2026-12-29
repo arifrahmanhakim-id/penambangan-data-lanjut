@@ -1,0 +1,9 @@
+banyak kategori pada data latih {'diag_1': 675, 'diag_2': 682, 'diag_3': 720, 'gabung': 13665}
+kategori gabung yang hanya muncul sekali 0.591
+
+penyandian                        kolom  AUC latih  AUC uji
+satu kolom per kategori           15742      0.683    0.599
+hashing 1024 kolom                 1024      0.637    0.586
+rata-rata sasaran, langsung           4      0.835    0.565
+rata-rata sasaran, ditarik m=50       4      0.736    0.574
+rata-rata sasaran, silang m=50        4      0.591    0.599

@@ -1,0 +1,37 @@
+orang 37700, tautan 289003, kepadatan 0.00041
+derajat rata-rata 15.3, tengah 6, terbesar 9458
+1% orang teratas memegang 0.26 dari semua ujung tautan
+rata-rata derajat teman 818; orang yang temannya lebih populer daripada dirinya 0.99
+
+jaringan                 pengelompokan   jarak rata-rata   95% berjarak
+GitHub                          0.0124              3.25              4
+acak penuh                      0.0004              4.14              5
+acak, derajat sama              0.0171              3.37              5
+
+pembelajaran mesin 0.258; tautan sesama jenis 0.845, bila acak menurut derajat 0.751
+koefisien campuran 0.378
+bagian teman pembelajaran mesin   banyak orang   sesungguhnya
+  tidak ada                              19718           0.12
+  0.0 sampai 0.1                          3746           0.04
+  0.1 sampai 0.3                          5768           0.20
+  0.3 sampai 0.6                          4219           0.59
+  0.6 sampai 1.0                          4249           0.86
+
+orang dihapus   acak: gugus terbesar   terpopuler dahulu
+           0%                   1.00                1.00
+           1%                   0.99                0.90
+           5%                   0.94                0.78
+          10%                   0.89                0.66
+          20%                   0.76                0.39
+          30%                   0.66                0.03
+
+Louvain: 12 komunitas berisi lebih dari 50 orang, modularitas 0.458
+ukuran   bagian pembelajaran mesin
+  7698                   0.74
+  6424                   0.10
+  6219                   0.18
+  6060                   0.06
+  2442                   0.26
+  2437                   0.05
+  2193                   0.19
+  2070                   0.10

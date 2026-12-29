@@ -1,0 +1,8 @@
+program studi 17, data latih per program 8 sampai 536
+
+cara melatih                      putaran kirim   ROC-AUC
+sendiri-sendiri                               0      0.905
+federasi, 1 langkah lokal                     5      0.880
+federasi, 20 langkah lokal                    5      0.905
+federasi, 20 langkah lokal                   50      0.917
+data digabung                                 -      0.917

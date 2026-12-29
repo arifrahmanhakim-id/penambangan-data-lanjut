@@ -1,0 +1,20 @@
+artikel 3000, kata berbeda 3953, kemunculan 482514
+
+topik   keterpaduan rata-rata   topik terburuk   kata teratas yang berbeda
+    5                   0.111           -0.006                        1.00
+   10                   0.195            0.050                        0.97
+   20                   0.249            0.064                        0.94
+   40                   0.238           -0.037                        0.90
+sepuluh kata acak      -0.282
+
+contoh topik dari 20
+ 0.579  4.1%  ayat allah alkitab kitab kristen tuhan raja
+ 0.562  4.0%  bola pemain musim sepak klub liga pertandingan
+ 0.333  3.9%  lagu album musik episode band singel grup
+ 0.322  4.4%  film penyanyi cinta karier drama terbaik pemeran
+ 0.314  2.4%  udara pesawat bandar stasiun jalur kereta internasional
+ 0.064  6.5%  hari bulan melakukan semua terjadi akhirnya lalu
+ 0.122  2.4%  acara musim televisi malaysia radio korea festival
+
+artikel campuran: Pantai Kondang Merak | 0.50 pulau sungai laut; 0.20 jenis makanan warna; 0.13 hari bulan melakukan
+topik yang ditemukan lagi dengan undian lain (kemiripan di atas 0,8) 13 dari 20

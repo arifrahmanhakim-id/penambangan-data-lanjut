@@ -1,0 +1,23 @@
+kolom yang diketahui orang luar                         unik   kelompok < 5
+program studi                                           0.000          0.000
++ usia masuk                                            0.031          0.127
++ jenis kelamin                                         0.060          0.197
++ status perkawinan                                     0.111          0.260
++ pendidikan sebelumnya                                 0.201          0.342
+program studi, usia dalam 4 golongan, jenis kelamin     0.001          0.012
+
+menghitung penerima beasiswa per program studi dengan derau Laplace
+program studi 17, penerima per program 0 sampai 278
+epsilon   galat mutlak rata-rata   galat relatif tengah
+0.1                       10.00                  0.161
+0.5                        1.99                  0.032
+1                          1.00                  0.016
+5                          0.20                  0.003
+
+model                             ROC-AUC uji   ROC-AUC tebakan keanggotaan
+pohon dalam, tanpa penahan             0.918                  0.666
+pohon dangkal                          0.918                  0.516
+regresi logistik                       0.916                  0.502
+logistik privat, epsilon 0.5           0.894                  0.508
+logistik privat, epsilon 2             0.909                  0.507
+logistik privat, epsilon 8             0.910                  0.507

@@ -1,0 +1,14 @@
+teks berlabel              30      60      90     120     150     180     210
+diundi                  0.653   0.765   0.793   0.815   0.825   0.832   0.835
+paling ragu             0.653   0.786   0.824   0.835   0.841   0.843   0.846
+
+50 dari 500 label sengaja dikelirukan
+teks yang diperiksa   label keliru ditemukan   bagian yang tepat
+25                                        22                0.88
+50                                        30                0.60
+100                                       45                0.45
+F1 makro: label keliru 0.797, 100 teratas diperbaiki 0.865, label asli 0.860
+
+teks 1000, semua pasangan 499500, pasangan yang dibandingkan 97
+salinan yang diubah satu kata: 100, serupa sedikitnya 0,5: 91, ditemukan: 90
+pasangan serupa yang memang sudah ada di kumpulan data: 0

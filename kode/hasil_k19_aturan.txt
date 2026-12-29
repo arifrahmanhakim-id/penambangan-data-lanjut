@@ -1,0 +1,21 @@
+contoh kecil, triase diikuti antibiotik True ; antibiotik didahului daftar True
+
+kasus 1050, calon aturan 720, dipenuhi 95% atau lebih 79, di antaranya melebihi kebiasaan 0,1 atau lebih 3
+pada paruh kedua kasus, 0.962 aturan tetap dipenuhi 95% atau lebih
+
+aturan yang paling melebihi kebiasaan                              kasus   paruh 1   paruh 2   kebiasaan
+Kembali ke IGD didahului Pulang A                                   159     0.962     0.919       0.636
+Kembali ke IGD didahului Masuk ruang rawat                          159     1.000     1.000       0.745
+Pulang A didahului Masuk ruang rawat                                334     1.000     0.997       0.745
+
+aturan yang paling berubah di antara kedua paruh
+Pulang A diikuti Kembali ke IGD                    0.458 menjadi 0.368, z = -2.4
+Masuk ruang rawat diikuti Kembali ke IGD           0.407 menjadi 0.330, z = -2.2
+Antibiotik infus diikuti Kembali ke IGD            0.354 menjadi 0.286, z = -2.1
+Uji laktat diikuti Kembali ke IGD                  0.350 menjadi 0.285, z = -2.0
+
+selang triase sepsis ke antibiotik menurut seperempat log
+11-2013 sampai 03-2014   206 kasus, tengah 1.09 jam, paling lambat 1 jam 0.490
+03-2014 sampai 06-2014   206 kasus, tengah 1.63 jam, paling lambat 1 jam 0.413
+06-2014 sampai 10-2014   206 kasus, tengah 1.69 jam, paling lambat 1 jam 0.374
+10-2014 sampai 02-2015   205 kasus, tengah 1.83 jam, paling lambat 1 jam 0.385

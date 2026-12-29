@@ -1,0 +1,5 @@
+kalimat 2115120, kata 32815708
+kosakata 60264
+skip-gram             6.2 menit
+PPMI dan SVD          2.7 menit, sel terisi 0.0085
+skip-gram potongan   14.0 menit

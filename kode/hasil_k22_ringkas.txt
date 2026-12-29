@@ -1,0 +1,24 @@
+kejadian 766079, barang berbeda 4619
+
+waduk 5.000 kejadian        sebenarnya   taksiran
+barang tersering ke-1              4895       3984
+barang tersering ke-2              3317       4290
+barang tersering ke-3              3260       3524
+
+sketsa 4 baris   angka disimpan   kelebihan tengah   20 teratas benar
+lebar 500                  2000                613                  9
+lebar 2000                 8000                 17                 17
+lebar 8000                32000                  0                 20
+
+saringan Bloom, 2.000 barang disimpan
+bit per barang   fungsi   salah mengaku ada   rumus
+             4        3               0.145   0.147
+             8        6               0.021   0.022
+            12        8               0.003   0.003
+
+HyperLogLog, barang berbeda sebenarnya 4619 
+kotak   taksiran   galat baku menurut rumus
+   64       4813           0.130
+  256       4523           0.065
+ 1024       4543           0.033
+ 4096       4522           0.016

@@ -1,0 +1,9 @@
+pasien uji 13998, undian 1000
+model                ROC-AUC   selang 95%
+Regresi logistik       0.659   0.647 sampai 0.672
+LightGBM               0.672   0.659 sampai 0.685
+LightGBM benih lain    0.671   0.659 sampai 0.684
+
+selisih terhadap LightGBM
+Regresi logistik     +0.0128   +0.0068 sampai +0.0187
+LightGBM benih lain  +0.0005   -0.0023 sampai +0.0032

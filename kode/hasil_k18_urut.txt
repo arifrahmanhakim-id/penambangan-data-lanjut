@@ -1,0 +1,15 @@
+pembeli dengan empat kunjungan atau lebih 2522, barang 2578, isi keranjang tengah 16
+bobot rantai pada kunjungan sebelum terakhir 0 0.3031, 0.1 0.3094, 0.25 0.3132, 0.5 0.3159, 1 0.3075, 2 0.2712
+bagian keranjang terakhir yang pernah dibeli sebelumnya 0.503
+
+sepuluh saran untuk kunjungan berikutnya, juga menurut banyaknya kunjungan sebelumnya
+penyusun saran                    recall            3-5   6-15              16+         barang lama
+terlaris                          0.0775        0.0767 0.0780          0.0789               0.277
+paling sering dibeli sendiri      0.2878        0.2622 0.3018          0.3270               0.985
+sering, paruh waktu 30 hari       0.2918        0.2604 0.3042          0.3538               0.981
+sering, paruh waktu 90 hari       0.3000        0.2641 0.3141          0.3708               0.985
+sering, paruh waktu 180 hari      0.3028        0.2686 0.3213          0.3558               0.985
+rantai dari kunjungan terakhir    0.1585        0.1475 0.1683          0.1650               0.396
+gabungan sering dan rantai        0.3143        0.2803 0.3329          0.3669               0.968
+
+gabungan dikurangi hitungan sendiri +0.0266, selang 95% [+0.0210; +0.0325]

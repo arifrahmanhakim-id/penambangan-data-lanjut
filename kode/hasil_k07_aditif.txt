@@ -1,0 +1,21 @@
+model                          ROC-AUC uji
+pohon keputusan, 3 lapis          0.622
+aditif, pohon satu cabang         0.664
+boosting penuh                    0.672
+
+|--- number_inpatient <= 1.5
+|   |--- number_inpatient <= 0.5
+|   |   |--- truncated branch of depth 2
+|   |--- number_inpatient >  0.5
+|   |   |--- truncated branch of depth 2
+|--- number_inpatient >  1.5
+|   |--- number_inpatient <= 4.5
+|   |   |--- truncated branch of depth 2
+|   |--- number_inpatient >  4.5
+|   |   |--- truncated branch of depth 2
+
+daun, laju kembali: 0.073 0.100 0.110 0.134 0.176 0.227 0.305 0.436
+
+sumbangan pada skor (logit) menurut model aditif
+number_inpatient   0: -0.20  1: +0.17  2: +0.47  3: +0.68  5: +1.14   sebaran di dalam nilai 0.0000
+time_in_hospital   1: -0.07  3: +0.02  5: +0.02  8: +0.02  12: -0.09   sebaran di dalam nilai 0.0000

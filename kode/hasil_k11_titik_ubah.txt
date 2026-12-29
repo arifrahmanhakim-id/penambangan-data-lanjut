@@ -1,0 +1,21 @@
+contoh kecil [4]
+
+deret buatan 300 titik, perubahan pada 100 dan 180, 300 ulangan
+tinggi loncatan   denda   titik ditemukan   dua-duanya dalam 5 langkah   titik palsu
+            0.5  2 log n             0.89                        0.077           0.51
+            0.5  3 log n             0.18                        0.020           0.08
+            1.0  2 log n             2.07                        0.707           0.39
+            1.0  3 log n             1.98                        0.687           0.34
+            2.0  2 log n             2.09                        0.990           0.09
+            2.0  3 log n             2.00                        0.980           0.02
+
+deret tanpa perubahan apa pun, bagian yang diberi titik ubah
+kaitan antarwaktu 0.0   denda biasa 0.007   denda disesuaikan 0.007
+kaitan antarwaktu 0.3   denda biasa 0.073   denda disesuaikan 0.000
+kaitan antarwaktu 0.6   denda biasa 0.590   denda disesuaikan 0.003
+
+pembeli per minggu toko daring, 102 minggu, simpangan derau 0.119
+denda 3 log n: 07-12-2009 383; 21-12-2009 94; 11-01-2010 261; 27-09-2010 432; 20-12-2010 133; 10-01-2011 223; 14-03-2011 266; 19-09-2011 389; 07-11-2011 521
+denda 6 log n: 07-12-2009 383; 21-12-2009 94; 11-01-2010 261; 27-09-2010 432; 20-12-2010 133; 10-01-2011 255; 19-09-2011 433
+
+SO2 bulanan setelah pola musim dibuang: 03-2013 1.72; 03-2014 1.15; 03-2015 0.80; 01-2016 0.66

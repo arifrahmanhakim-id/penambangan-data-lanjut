@@ -1,0 +1,11 @@
+peserta 3100 dari 6000, nilai awal peserta -0.42, bukan peserta 0.45
+dampak rata-rata sebenarnya 4.11, bagi peserta 5.26
+
+cara menaksir (10 data simulasi)       taksiran   bias   simpangan
+selisih rata-rata                          -2.61   -6.72       0.21
+regresi linear                              4.04   -0.07       0.19
+regresi linear + kehadiran                 -8.30  -12.41       0.16
+tanpa kolom nilai awal, AIPW               -4.41   -8.51       0.17
+double machine learning                     3.97   -0.14       0.23
+AIPW                                        4.15    0.04       0.20
+uji acak, selisih rata-rata                 4.16    0.05       0.23

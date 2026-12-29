@@ -1,0 +1,9 @@
+data d4ad13847dcd, latih 2546, validasi 849, uji 849
+
+percobaan            AP validasi   ROC-AUC   ukuran (kB)   ms per baris
+regresi logistik           0.868     0.908             2            4.9
+LightGBM kecil             0.870     0.910           109            3.1
+LightGBM besar             0.838     0.895          4037            4.0
+
+dinaikkan: regresi logistik (yang lebih rumit harus unggul 0,005)
+AP uji 0.869, ambang 0.384

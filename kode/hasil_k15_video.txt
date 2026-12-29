@@ -1,0 +1,14 @@
+cahaya tetap: kendaraan sebenarnya 49
+cara                                    terhitung   benar   presisi   recall
+selisih bingkai                                 0       0      0.00     0.00
+latar tetap                                    48      48      1.00     0.98
+latar menyesuaikan                             48      48      1.00     0.98
+latar menyesuaikan, cahaya disamakan           47      47      1.00     0.96
+
+cahaya berubah: kendaraan sebenarnya 49
+cara                                    terhitung   benar   presisi   recall
+selisih bingkai                                 1       1      1.00     0.02
+latar tetap                                    49      30      0.61     0.61
+latar menyesuaikan                             47      47      1.00     0.96
+latar menyesuaikan, cahaya disamakan           47      47      1.00     0.96
+

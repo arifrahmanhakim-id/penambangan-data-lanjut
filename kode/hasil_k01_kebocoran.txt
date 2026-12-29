@@ -1,0 +1,3 @@
+kolom yang dipakai              ROC-AUC
+diketahui saat pasien pulang      0.672
+ditambah kunjungan berikutnya     0.799

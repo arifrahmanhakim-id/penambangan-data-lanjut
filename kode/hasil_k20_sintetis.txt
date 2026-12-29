@@ -1,0 +1,35 @@
+minggu 209, sebelum kebijakan 157, stasiun 12
+contoh kecil, bobot [0.5 0.5]
+
+kebijakan buatan menurunkan PM2.5 di Dongsi 15% sejak Maret 2016
+stasiun penyusun tiruan: Tiantan 0.54, Guanyuan 0.19, Wanliu 0.11, Shunyi 0.06, Huairou 0.05, Aotizhongxin 0.03, Wanshouxigong 0.02
+galat tiruan sebelum kebijakan 0.065 (skala log), sesudahnya 0.130
+
+cara menaksir                      dampak
+sesudah dikurangi sebelum          -16.7%
+selisih dari selisih               -10.3%
+kontrol sintetis                   -10.0%
+
+uji plasebo, kebijakan diandaikan terjadi di stasiun lain
+stasiun          dampak semu   galat sesudah/sebelum
+Dongsi                -10.0%                2.01
+Tiantan                -2.9%                1.50
+Aotizhongxin           -4.1%                1.31
+Wanliu                 -7.9%                1.12
+Guanyuan               +4.3%                1.09
+Shunyi                 +1.2%                1.02
+Dingling               +8.4%                0.97
+Gucheng                +3.3%                0.89
+Huairou                -5.0%                0.76
+Changping              -2.9%                0.63
+Nongzhanguan           +2.2%                0.57
+Wanshouxigong          +1.4%                0.46
+nilai p 0.083
+
+bila kebijakan diterapkan bergantian di setiap stasiun
+dampak sebenarnya   taksiran rata-rata   simpangan   stasiun berurutan pertama
+               0%                 0.3%        4.7                        0.08
+              -5%                -4.7%        4.5                        0.25
+             -10%                -9.7%        4.2                        0.25
+             -15%               -14.7%        4.0                        0.67
+             -25%               -24.8%        3.5                        1.00

@@ -1,0 +1,26 @@
+semua bagian: kerugian 43.7 per 100 hari
+
+kelompok fitur yang dibuang           kerugian   perubahan
+kadar 3 sampai 24 jam terakhir            40.3        -3.5
+kadar siang hari ini dan sepekan          43.1        -0.7
+gas lain (CO dan NO2)                     42.5        -1.2
+cuaca malam                               38.1        -5.7
+rata-rata kota                            44.2        +0.4
+bulan                                     41.2        -2.6
+
+langkah keputusan yang diganti        kerugian   perubahan
+peluang tanpa kalibrasi                   42.4        -1.4
+ambang 0,5                                47.1        +3.4
+ramalan tengah terhadap 75                58.7       +15.0
+
+kerugian pada baris yang sensornya dimatikan
+bagian mati   sebelum dimatikan   dibiarkan kosong   diisi rata-rata stasiun lain
+10%                        47.4               39.7                           45.3
+30%                        46.0               41.4                           41.4
+60%                        42.6               40.7                           42.6
+
+bulan           3     4     5     6     7     8     9    10    11    12     1     2
+kerugian       44    73    46    45    43    37    45    38    44    51    28    31
+cakupan      0.65  0.81  0.73  0.88  0.86  0.73  0.81  0.85  0.73  0.71  0.77  0.81
+peluang      0.40  0.34  0.29  0.35  0.42  0.34  0.25  0.35  0.39  0.38  0.44  0.40
+kenyataan    0.44  0.44  0.23  0.35  0.48  0.15  0.29  0.41  0.47  0.51  0.41  0.33

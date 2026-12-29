@@ -1,0 +1,6 @@
+akurasi pada 100 baris berikutnya, sebelum baris itu dipelajari (10 ulangan)
+cara                     baris 1-4 ribu   sesudah berubah   4-8 ribu   8-12 ribu
+dibekukan                         0.908             0.612      0.612       0.430
+bertahap                          0.909             0.714      0.879       0.893
+jendela 1000 baris                0.908             0.685      0.873       0.895
+semua data sejak awal             0.908             0.627      0.715       0.672

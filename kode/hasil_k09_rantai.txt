@@ -1,0 +1,28 @@
+pembeli 5824, perpindahan pada 18 bulan pertama 54990
+
+dari / ke                  aktif  jeda 1-2 bulan  jeda 3-5 bulan   jeda 6+ bulan
+aktif                      0.376           0.624           0.000           0.000
+jeda 1-2 bulan             0.246           0.432           0.322           0.000
+jeda 3-5 bulan             0.142           0.000           0.625           0.233
+jeda 6+ bulan              0.074           0.000           0.000           0.926
+sebaran jangka panjang 0.167 0.184 0.157 0.492  nilai eigen kedua 0.801
+
+ramalan bagian aktif di antara pembeli yang sudah ada pada bulan ke-18
+bulan ke depan   rantai   nyata
+             1    0.182   0.180
+             2    0.177   0.167
+             3    0.175   0.159
+             4    0.173   0.200
+             5    0.172   0.205
+             6    0.171   0.252
+
+uji ingatan satu bulan G = 22173, derajat bebas 8, batas 1% 20
+peluang aktif bulan depan menurut dua bulan terakhir
+aktif, aktif           0.581  dari 5907
+jeda pendek, aktif     0.346  dari 3795
+jeda panjang, aktif    0.182  dari 578
+aktif, jeda            0.274  dari 9926
+jeda, jeda             0.206  dari 6757
+
+belanja rata-rata pada bulan aktif 654 pound; nilai masa depan dengan potongan 1% per bulan
+aktif 11,968  jeda 1-2 bulan 11,103  jeda 3-5 bulan 10,789  jeda 6+ bulan 10,538

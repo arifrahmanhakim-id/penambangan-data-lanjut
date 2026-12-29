@@ -1,0 +1,12 @@
+kunjungan 99343, pasien 69990, kembali <30 hari 0.114
+kunjungan milik pasien berulang 0.460
+
+latih 59752, kalibrasi 19738, uji 19853
+model               akurasi  recall  ROC-AUC     AP
+selalu tidak          0.884   0.000    0.500  0.116
+LightGBM              0.884   0.008    0.672  0.231
+
+ROC-AUC lipatan silang 4 bagian       acak  per pasien
+LightGBM                              0.677       0.674
+Hutan acak                            0.656       0.653
+Hutan acak + nomor pasien             0.658       0.654

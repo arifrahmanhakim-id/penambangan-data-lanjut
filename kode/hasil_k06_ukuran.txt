@@ -1,0 +1,35 @@
+ambang     TP     FP     FN     TN   presisi  recall  spesifisitas     F1    MCC
+  0.05   2214  15400     96   2143     0.126   0.958         0.122  0.222  0.082
+  0.10   1517   7427    793  10116     0.170   0.657         0.577  0.270  0.150
+  0.15    931   3171   1379  14372     0.227   0.403         0.819  0.290  0.176
+  0.20    532   1399   1778  16144     0.276   0.230         0.920  0.251  0.163
+  0.30    204    330   2106  17213     0.382   0.088         0.981  0.143  0.138
+  0.50     18     13   2292  17530     0.581   0.008         0.999  0.015  0.057
+
+ROC-AUC 0.672; pasangan yang urutannya benar 0.671
+
+laju kejadian   ROC-AUC      AP   AP dibagi laju
+        0.010     0.683   0.028              2.8
+        0.050     0.670   0.113              2.3
+        0.116     0.672   0.230              2.0
+        0.300     0.671   0.478              1.6
+        0.500     0.671   0.672              1.3
+
+pasien teratas   presisi   kelipatan   bagian kejadian terjaring
+            1%     0.465         4.0                       0.040
+            5%     0.319         2.7                       0.137
+           10%     0.274         2.4                       0.235
+           20%     0.229         2.0                       0.394
+
+manfaat bersih per 1000 pasien menurut kurva keputusan
+ambang   semua ditindak   model terkalibrasi   model berbobot kelas
+  0.05             69.8                 70.7                   69.9
+  0.10             18.2                 34.8                   18.8
+  0.15            -39.6                 18.7                  -36.9
+  0.20           -104.6                  9.2                  -95.1
+  0.25           -178.2                  4.6                 -149.4
+  0.30           -262.3                  3.2                 -193.3
+
+uraian Brier       tak pasti - pemisahan + ketidakandalan = Brier
+tanpa bobot           0.1028      0.0052           0.0002  0.0979
+bobot kelas           0.1028      0.0050           0.1107  0.2085

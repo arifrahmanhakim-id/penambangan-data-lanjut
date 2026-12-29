@@ -1,0 +1,17 @@
+lolos  dua belas stasiun diramal setiap hari
+lolos  tidak ada fitur dari hari yang diramal
+lolos  mengubah jawaban tidak mengubah ramalan
+lolos  ramalan ulang sama dengan yang tersimpan
+lolos  batas bawah tidak melebihi batas atas
+lolos  sensor kosong tetap menghasilkan peluang
+lolos  tanggal tanpa data dijawab 404
+lolos  tanggal yang salah tulis dijawab 422
+lolos  data basi terdeteksi
+lolos  dasbor dapat dibuka
+
+10 dari 10 pengujian lolos
+
+pengguna bersamaan   permintaan/detik   persentil 95 (ms)
+1                                 551                   2
+20                                667                  33
+100                               592                 429

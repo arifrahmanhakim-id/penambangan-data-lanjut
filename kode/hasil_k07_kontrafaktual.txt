@@ -1,0 +1,8 @@
+pasien di atas ambang 0.2: 1931, diperiksa 200
+kolom yang boleh diubah      satu perubahan   dua perubahan   tidak ditemukan
+semua, termasuk riwayat           0.770           0.095           0.135
+hanya layanan saat ini            0.555           0.125           0.320
+
+contoh pasien, peluang 0.207
+semua, termasuk riwayat: number_inpatient 3 -> 0, peluang menjadi 0.081
+hanya layanan saat ini: time_in_hospital 3 -> 11, peluang menjadi 0.146

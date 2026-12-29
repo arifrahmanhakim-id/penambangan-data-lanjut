@@ -1,0 +1,5 @@
+jam 33367, sasaran merangkum 72 jam
+panjang blok uji    tanpa jeda   jeda 72 jam   jeda 144 jam
+   7 hari                 44.0          45.3           45.4
+  30 hari                 45.7          46.2           46.3
+  90 hari                 46.2          46.4           46.4

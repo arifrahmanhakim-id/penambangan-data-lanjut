@@ -1,0 +1,17 @@
+baris asli 2122, baris yang tidak pernah dilihat pembuat tiruan 2122, kolom 14
+
+data latih                        AUC di uji   beda korelasi   salinan persis              lebih dekat
+data asli                               0.909           0.000            1.000                       1.000
+kolom diundi terpisah                   0.490           0.208            0.000                       0.466
+kopula Gauss                            0.848           0.132            0.000                       0.510
+pohon, daun 50                          0.890           0.038            0.000                       0.520
+pohon, daun 5                           0.896           0.018            0.005                       0.621
+pohon, daun 1                           0.906           0.016            0.998                       0.999
+
+penyerang menebak apakah seseorang termasuk data asal, dari jaraknya ke data tiruan
+cara membuat              ROC-AUC penyerang   100 tebakan paling yakin benar
+kolom diundi terpisah                 0.497                           0.49
+kopula Gauss                          0.516                           0.47
+pohon, daun 50                        0.512                           0.59
+pohon, daun 5                         0.564                           0.78
+pohon, daun 1                         0.822                           1.00

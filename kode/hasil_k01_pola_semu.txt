@@ -1,0 +1,6 @@
+kolom diuji 1000
+p < 0.05                41
+p < 0.05 / 1000         0
+Benjamini-Hochberg 5%   0
+korelasi terkuat 0.239, p = 0.0007
+kolom yang sama pada 200 baris baru -0.003

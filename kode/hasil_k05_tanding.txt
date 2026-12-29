@@ -1,0 +1,6 @@
+model              validasi: terburuk  tengah  terbaik   uji AUC  uji AP    detik
+Regresi logistik                0.656   0.657    0.657     0.660   0.214      2.0
+Random forest                   0.656   0.661    0.663     0.668   0.218      6.7
+XGBoost                         0.655   0.666    0.670     0.669   0.226      2.8
+LightGBM                        0.625   0.665    0.672     0.675   0.230      2.6
+CatBoost                        0.656   0.666    0.672     0.670   0.227     15.3

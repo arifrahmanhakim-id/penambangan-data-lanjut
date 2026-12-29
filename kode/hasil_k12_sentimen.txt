@@ -1,0 +1,22 @@
+teks 1000, kata buang 123, kata sangkal di dalamnya: belum, nggak, tidak
+
+pengolahan                          kosakata   F1 makro
+apa adanya                              4882      0.773
+huruf kecil                             4261      0.789
++ kata buang                            4157      0.767
++ kata buang, sangkal disimpan          4160      0.787
++ kata dasar                            3131      0.783
++ penanda sangkal                       4613      0.800
+
+model dan satuan                    F1 makro
+Naive Bayes, kata                      0.749
+Naive Bayes, kata dan pasangan         0.724
+Regresi logistik, kata                 0.789
+Regresi logistik, kata dan pasangan    0.777
+SVM linear, kata dan pasangan          0.773
+Regresi logistik, 3-5 huruf            0.799
+
+kata dengan bobot terbesar
+negative  tidak, kurang, saja, mengecewakan, kotor, mahal, biasa
+neutral   membohongi, bekerja, kartu, traveloka, sedang, sebelum, kirim
+positive  enak, nyaman, tempatnya, cukup, dan, sangat, cocok

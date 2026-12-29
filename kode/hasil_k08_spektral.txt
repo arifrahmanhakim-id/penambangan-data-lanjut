@@ -1,0 +1,18 @@
+lima simpul, nilai eigen [0.    0.519 2.311 3.    4.17 ] 
+vektor Fiedler [-0.42 -0.42 -0.2   0.34  0.7 ]
+
+bentuk              k-means   spektral   lima nilai eigen terkecil
+dua bulan sabit       0.232      1.000    0.0000 0.0000 0.0011 0.0012 0.0038
+dua lingkaran        -0.002      1.000    0.0000 0.0000 0.0027 0.0028 0.0036
+tiga gumpalan         0.946      0.936    0.0000 0.0036 0.0043 0.0247 0.0272
+
+tetangga pada graf        3      5     10     20     40     80
+kecocokan             0.343  1.000  1.000  1.000  0.987  0.639
+
+kesepakatan 100 klasterisasi pada 1.500 mahasiswa
+k   pasangan mantap   pasangan ragu   mahasiswa di perbatasan
+2             0.967           0.033                     0.017
+3             0.962           0.038                     0.019
+4             0.661           0.339                     0.277
+5             0.715           0.285                     0.219
+6             0.781           0.219                     0.075

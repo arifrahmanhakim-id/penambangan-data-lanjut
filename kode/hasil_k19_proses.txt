@@ -1,0 +1,30 @@
+kejadian 15214, kasus 1050, kegiatan 16, kejadian per kasus tengah 13
+jalur berbeda 846, yang hanya dilalui satu kasus 784
+tanpa uji laboratorium: jalur berbeda 182, sepuluh teratas mencakup 0.620
+
+jalur tersering tanpa uji laboratorium                                     kasus
+Daftar > Triase > Sepsis > Cairan > Antibiotik > Rawat > Pulang A            131
+Daftar > Triase > Sepsis                                                     121
+Daftar > Triase > Sepsis > Cairan > Antibiotik > Rawat > Pulang A > Kembali   92
+Daftar > Triase > Sepsis > Cairan > Antibiotik                                88
+
+hubungan langsung 115, yang dilalui 50 kali atau lebih 39
+dari                 ke                    banyak  ketergantungan
+Pendaftaran IGD      Triase                   971            0.99
+Triase               Triase sepsis            905            0.99
+Cairan infus         Antibiotik infus         501            0.78
+Uji leukosit         Uji CRP                 1778            0.10
+Uji CRP              Uji leukosit            1445           -0.10
+
+aturan                                                kasus  melanggar   bagian
+kasus dimulai dengan pendaftaran                       1050       55    0.052
+triase dilakukan sebelum triase sepsis                 1049       17    0.016
+laktat diperiksa sebelum antibiotik                     823      160    0.194
+antibiotik paling lambat 1 jam sesudah triase sepsis    823      481    0.584
+antibiotik paling lambat 3 jam sesudah triase sepsis    823      185    0.225
+
+selang (jam)                                  kasus  tengah  persentil 90
+Pendaftaran IGD ke Triase                      1044    0.14          0.38
+Triase ke Triase sepsis                        1032    0.01          0.37
+Triase sepsis ke Antibiotik infus               823    1.53          3.94
+Antibiotik infus ke Masuk ruang rawat           687    1.30          4.71

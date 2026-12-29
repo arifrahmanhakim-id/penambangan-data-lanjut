@@ -1,0 +1,27 @@
+selisih dari selisih, dampak sebenarnya 4
+tren kota          sesudah saja   sebelum-sesudah   selisih dari selisih   uji palsu
+sejajar                  -5.99              6.97                  4.04                 0.32
+tidak sejajar            -2.14              9.40                  6.34                 1.27
+
+batas nilai 50, dampak sebenarnya 5
+selisih kedua kelompok -24.56
+lebar jendela   orang   taksiran   galat baku
+            2     729       5.48         1.19
+            5    1897       4.54         0.75
+           10    3926       4.95         0.52
+           25   10149       5.30         0.32
+
+undangan diundi, keikutsertaan bebas, dampak sebenarnya 4
+peserta lawan bukan peserta -1.31
+akibat undangan pada nilai 1.15, pada keikutsertaan 0.28, perbandingannya 4.13
+
+perancu tersembunyi, dampak sebenarnya 0
+pengaruh pada ikut   pengaruh pada nilai   dampak semu
+               0.5                   2.0          0.99
+               1.0                   2.0          1.64
+               1.0                   4.0          3.23
+               2.0                   4.0          4.89
+
+uji acak 1.000 orang, dampak sebenarnya 1   taksiran   simpangan   ditemukan
+selisih rata-rata                              0.98        0.63        0.34
+dikoreksi nilai sebelum percobaan              0.99        0.37        0.75

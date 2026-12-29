@@ -1,0 +1,25 @@
+kunjungan uji 19853, laju kembali 0.116
+
+dihubungi   presisi model   presisi aturan   titik impas biaya/manfaat
+       2%           0.428            0.368                0.428
+       5%           0.319            0.277                0.319
+      10%           0.274            0.243                0.274
+      20%           0.229            0.201                0.229
+      40%           0.178            0.158                0.178
+     100%           0.116            0.116                0.116
+
+nilai terbaik per 1.000 kunjungan, biaya panggilan 1
+manfaat per kasus   bagian terbaik   model   aturan   semua dihubungi
+                3               2%     5.7      2.1            -650.9
+                5              12%    38.9     23.8            -418.2
+                8              33%   182.2    133.0             -69.2
+               12              58%   505.6    396.3             396.3
+
+10.000 keadaan, kapasitas 10% kunjungan
+pilihan     tengah       5%      95%   peluang rugi
+model         29.9    -72.3    171.6          0.340
+aturan        27.6    -64.3    153.5          0.335
+peluang model lebih baik daripada aturan 0.626
+korelasi peringkat dengan nilai model, manfaat per kasus      +0.94
+korelasi peringkat dengan nilai model, biaya panggilan        -0.31
+korelasi peringkat dengan nilai model, biaya perawatan model  -0.08

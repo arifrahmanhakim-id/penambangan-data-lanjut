@@ -1,0 +1,16 @@
+hari uji 365, baris uji 4334, hari buruk 0.376, ambang peluang 0.20
+
+aturan                           diperingati  tertangkap  presisi  biaya/100 hari
+tidak pernah                           0.000       0.000      nan           150.3
+selalu                                 1.000       1.000    0.376            62.4
+kemarin siang di atas ambang           0.376       0.556    0.556            83.4
+nilai terakhir di atas ambang          0.394       0.691    0.659            59.8
+ramalan tengah di atas ambang          0.406       0.703    0.651            58.7
+peluang > 0,20                         0.556       0.863    0.583            43.7
+
+rentang 80%: cakupan 0.776, lebar tengah 95
+peluang yang diberikan   banyak   benar-benar buruk
+0.0 sampai 0.2              1925               0.116
+0.2 sampai 0.5               319               0.292
+0.5 sampai 0.8              1996               0.619
+0.8 sampai 1.0                94               0.819

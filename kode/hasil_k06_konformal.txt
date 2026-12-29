@@ -1,0 +1,17 @@
+contoh kecil, batas = 6
+
+himpunan     cakupan  tidak  kembali  isi satu  isi dua  kosong
+umum           0.896  1.000    0.109     0.963    0.037   0.000
+per kelas      0.896  0.896    0.901     0.348    0.652   0.000
+
+lama rawat rata-rata 4.39 hari, setengah lebar r = 4.27
+galat mutlak rata-rata model 2.23, menebak median 2.24
+rentang            cakupan  lebar  belum/jarang  sering dirawat
+mutlak, dari nol     0.897   7.56         0.899           0.857
+mutlak, MAPIE        0.897   7.56         0.899           0.857
+kuantil, MAPIE       0.950   9.33         0.952           0.926
+
+cakupan pada rawat 1-7 hari dan 8-14 hari
+mutlak, dari nol     0.991    0.350
+mutlak, MAPIE        0.991    0.350
+kuantil, MAPIE       0.997    0.682

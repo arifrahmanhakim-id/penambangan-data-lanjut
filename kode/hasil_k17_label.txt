@@ -1,0 +1,12 @@
+simpul 37700, tautan 289003, kelas positif 0.258
+
+ROC-AUC menurut bagian simpul yang berlabel
+cara                     0,1%     1%    10%    50%
+derajat saja          0.521  0.612  0.612  0.612
+suara tetangga        0.505  0.550  0.676  0.770
+penyebaran label      0.804  0.829  0.848  0.867
+vektor jalan acak     0.793  0.833  0.869  0.875
+
+menurut derajat simpul uji       1-2    3-10   11-50     >50
+suara tetangga                 0.681   0.776   0.868   0.922
+penyebaran label               0.828   0.884   0.914   0.925

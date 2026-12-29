@@ -1,0 +1,17 @@
+contoh kecil {'roti': 4, 'susu': 4, 'teh': 3, 'roti > susu': 3}
+
+pembeli dengan dua nota atau lebih 4234, dukungan minimum 255
+banyak pola menurut panjang {1: 456, 2: 188, 3: 11}
+pola dua langkah 188, di antaranya barang yang sama dibeli lagi 44
+pola dua barang berbeda 144, melebihi urutan acak dengan z > 3: 15, z > 5: 7
+
+terbanyak menurut dukungan                                            n   acak     z
+RED HANGING HEART T-LIGHT HOLDE > WHITE HANGING HEART T-LIGHT HOL   418    420  -0.2
+WHITE HANGING HEART T-LIGHT HOL > RED HANGING HEART T-LIGHT HOLDE   414    419  -0.7
+WHITE HANGING HEART T-LIGHT HOL > HEART OF WICKER SMALL             394    370   3.3
+terkuat menurut urutan
+LUNCH BAG SPACEBOY DESIGN       > LUNCH BAG VINTAGE DOILY           255    216   7.3
+REGENCY CAKESTAND 3 TIER        > SET OF 3 REGENCY CAKE TINS        259    210   7.2
+PACK OF 72 RETROSPOT CAKE CASES > 60 CAKE CASES VINTAGE CHRISTMAS   274    228   7.0
+LUNCH BAG RED RETROSPOT         > LUNCH BAG VINTAGE DOILY           276    239   6.7
+REGENCY CAKESTAND 3 TIER        > GREEN REGENCY TEACUP AND SAUCER   258    228   6.5

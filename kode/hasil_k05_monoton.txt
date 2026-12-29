@@ -1,0 +1,16 @@
+baris latih   kendala   AUC uji   pasien dengan peluang turun
+       1000     tanpa    0.5850           0.864
+       1000      arah    0.5953           0.000
+       5000     tanpa    0.6323           0.994
+   rata-rata peluang pada 0 sampai 8 rawat inap 0.087 0.114 0.143 0.146 0.141 0.186 0.178 0.218 0.320
+       5000      arah    0.6311           0.000
+   rata-rata peluang pada 0 sampai 8 rawat inap 0.094 0.112 0.155 0.172 0.218 0.230 0.232 0.261 0.312
+      59752     tanpa    0.6719           0.204
+   rata-rata peluang pada 0 sampai 8 rawat inap 0.086 0.119 0.157 0.183 0.219 0.248 0.251 0.273 0.339
+      59752      arah    0.6731           0.000
+   rata-rata peluang pada 0 sampai 8 rawat inap 0.085 0.118 0.154 0.180 0.213 0.244 0.247 0.274 0.336
+
+batas interaksi pada seluruh data latih
+bebas                              0.6719
+riwayat dan kolom lain terpisah    0.6706
+tanpa interaksi sama sekali        0.6633

@@ -1,0 +1,9 @@
+deret      ragam sisa   kekuatan tren   musiman harian   musiman mingguan
+TEMP            0.035           0.962            0.645              0.172
+O3              0.182           0.683            0.681              0.179
+PM2.5           0.487           0.437            0.102              0.140
+NO2             0.422           0.421            0.302              0.173
+
+autokorelasi pada jarak (jam)      1      6     24     48    168
+O3                             0.96   0.46   0.77   0.70   0.63
+PM2.5                          0.97   0.77   0.45   0.20   0.05

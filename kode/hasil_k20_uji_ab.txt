@@ -1,0 +1,15 @@
+dari 10% menjadi   orang per kelompok
+15.0                              683
+12.0                             3839
+11.0                            14749
+10.5                            57760
+
+tanpa perbedaan sama sekali, dinyatakan berbeda
+dilihat sekali pada hari ke-28                 0.049
+dilihat setiap minggu, berhenti bila z > 1,96  0.123
+dilihat setiap hari, berhenti bila z > 1,96    0.271
+dilihat setiap hari, batas z > 3               0.022
+
+bila bedanya nyata, 10% lawan 12%, ditemukan
+dilihat sekali pada hari ke-28                 0.928
+dilihat setiap hari, batas z > 3               0.728

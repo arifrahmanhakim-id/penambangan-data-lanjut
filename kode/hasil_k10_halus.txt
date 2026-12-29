@@ -1,0 +1,24 @@
+titik          skor z terbesar   Mahalanobis
+(2.0; 2.0)              2.00          2.05
+(1.5; -1.5)              1.50          6.71
+
+penyimpangan disuntikkan pada arus motor, ambang meloloskan 1% keadaan normal
+pendeteksi                  0 sb   1 sb   2 sb   4 sb
+skor z terbesar             0.01   0.01   0.01   0.01
+PCA, galat susun ulang      0.01   0.01   0.05   0.98
+Isolation Forest            0.01   0.01   0.01   0.01
+Mahalanobis                 0.01   0.01   0.02   0.13
+
+acuan normal          jendela palsu/minggu   gangguan   bagian tertangkap
+tetap sejak Februari                 114.3          4               0.991
+bergulir 14 hari                     115.2          4               0.991
+bergulir 28 hari                     115.0          4               0.991
+
+hari yang memuat alarm palsu 100 dari 153
+sepuluh hari terbanyak memuat bagian 0.81, dua hari teratas 2020-06-23, 2020-06-24
+rata-rata                 saat alarm palsu   masa latih
+Motor_current                         5.10         1.62
+TP2                                   6.50         0.90
+MPG                                   0.01         0.90
+DV_pressure                           0.63        -0.00
+Oil_temperature                      66.71        58.87

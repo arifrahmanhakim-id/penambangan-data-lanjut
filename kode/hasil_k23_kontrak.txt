@@ -1,0 +1,12 @@
+bagian baris yang melanggar pada data latih
+  nilai masuk 80 sampai 200                        0.000
+  lulus tidak melebihi yang diambil                0.000
+  ada nilai bila ada yang lulus                    0.000
+  tidak lulus satu pun setelah semester 1 lancar   0.008
+
+kiriman                   baris melanggar  pergeseran terbesar
+normal                              0.004  ambil_2 (1.3)
+skala nilai masuk berubah           1.000  nilai_masuk (234.8)
+semester 2 terisi nol               0.188  nilai_2 (17.5)
+status biaya terbalik               0.004  biaya_lunas (69.6)
+kolom semester tertukar             0.140  lulus_2 (3.4)

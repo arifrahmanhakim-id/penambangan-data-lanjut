@@ -1,0 +1,12 @@
+pelanggan rekaan 900, tiga kelompok
+cara                                              ARI
+k-means, angka mentah                           0.242
+k-means, angka diseragamkan                     0.478
+k-means, angka dan kolom satu-nol               0.795
+k-medoid, jarak Gower                           0.711
+
+wakil setiap klaster
+usia   belanja   kanal     bayar
+  43       743   telepon   tunai
+  40       650   toko      kartu
+  24       138   aplikasi  dompet

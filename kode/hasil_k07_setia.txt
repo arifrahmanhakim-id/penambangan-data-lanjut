@@ -1,0 +1,13 @@
+kunjungan 4000, kolom 45, selisih jumlah sumbangan dengan logit 7.1e-15
+
+penurunan logit rata-rata pada 800 pasien berisiko tertinggi
+kolom dihapus           1      3      5     10     semua
+SHAP per pasien       0.655  0.908  1.006  1.107     0.844
+kolom penting umum    0.429  0.696  0.759  0.784     0.832
+acak                  0.013  0.059  0.089  0.179     0.824
+
+uji label acak
+benih lain, label asli   AUC 0.671, korelasi peringkat umum 0.989, per pasien 0.859, besar sumbangan 1.19
+label diacak             AUC 0.484, korelasi peringkat umum 0.941, per pasien -0.066, besar sumbangan 0.39
+enam kolom teratas, label asli  number_inpatient, discharge_disposition_id, medical_specialty, number_diagnoses, diag_1, age
+enam kolom teratas, label acak  medical_specialty, age, discharge_disposition_id, num_lab_procedures, diag_1, time_in_hospital

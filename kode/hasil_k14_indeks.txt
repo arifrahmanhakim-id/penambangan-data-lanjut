@@ -1,0 +1,19 @@
+vektor 60264, panjang 100, 24 MB
+
+cara                         diperiksa   sebelas teratas ditemukan   milidetik
+semua vektor                     1.000                   1.000            1.96
+256 kelompok, buka 1            0.005                   0.551            0.07
+256 kelompok, buka 4            0.020                   0.868            0.11
+256 kelompok, buka 16           0.073                   0.980            0.30
+256 kelompok, buka 64           0.267                   0.999            1.01
+
+vektor dipadatkan menjadi 20 bita, seluruhnya 1.2 MB
+hanya vektor padat           ditemukan 0.490
+100 teratas dihitung ulang   ditemukan 0.940
+
+penggalan (kata)   banyak   urutan 1   tiga teratas
+20                    358      0.444          0.694
+40                    187      0.583          0.833
+60                    131      0.667          0.861
+120                    91      0.611          0.806
+pasal utuh             76      0.639          0.806

@@ -1,0 +1,15 @@
+lebar jendela   jarak dua puncak yang bergeser
+            0               4.47
+            1               3.16
+            2               0.00
+
+menebak kolom dari bentuk 24 jam, 1200 hari latih, 600 hari uji
+ukuran jarak              tepat
+Euclid                    0.642
+DTW, jendela 1 jam        0.647
+DTW, jendela 3 jam        0.623
+DTW, tanpa batas          0.572
+
+ozon Mei-September 2016, potongan tiga hari
+paling mirip   2016-06-03 pukul 16 dan 2016-07-22 pukul 19, jarak 1.02
+paling ganjil  2016-07-19 pukul 00, jarak 8.73, nilai tengah semua 3.78

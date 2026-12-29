@@ -1,0 +1,13 @@
+galat tebakan tipe: could not parse `0.4` as dtype `i64` at column 'RAIN' (column number 15)
+baris 420768, kolom 14
+
+berkas                     MB  terhadap CSV
+CSV                      40.1         1.00
+Parquet uncompressed     40.0         1.00
+Parquet snappy           12.7         0.32
+Parquet zstd              8.4         0.21
+
+kelompok baris 9
+byte per kolom (ribu) {'station': 1, 'waktu': 1773, 'PM2.5': 699, 'PM10': 748, 'SO2': 388, 'NO2': 661, 'CO': 418, 'O3': 665, 'TEMP': 744, 'PRES': 738, 'DEWP': 711, 'RAIN': 48, 'WSPM': 601, 'wd': 191}
+kolom station dan PM2.5 saja 700 ribu byte, 0.083 dari isi
+catatan kelompok pertama: PM2.5 min 2.0, maks 898.0, kosong 1222

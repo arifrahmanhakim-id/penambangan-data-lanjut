@@ -1,0 +1,8 @@
+data       [10 11  9 10 12 10 60 65]
+skor z     [-0.6 -0.5 -0.6 -0.6 -0.5 -0.6  1.6  1.8]
+skor kokoh [-0.3  0.3 -1.  -0.3  1.  -0.3 33.4 36.8] median 10.5, MAD 1.0
+
+peringkat dari 602 titik (1 = paling aneh)
+titik                       jarak ke pusat   Isolation Forest   LOF
+dekat klaster padat                    581                  3     1
+jauh dari semuanya                       1                  1     2

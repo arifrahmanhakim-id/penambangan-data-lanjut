@@ -1,0 +1,15 @@
+baris per panggilan   milidetik per panggilan   baris per detik
+1                                         2.0               507
+10                                        2.0              5111
+100                                       2.1             47416
+1000                                      2.4            422172
+10000                                     2.9           3479592
+
+dilatih dua kali         cap jawaban pertama   cap jawaban kedua
+regresi logistik                  fed557f674          fed557f674
+LightGBM kecil                    373f76f634          373f76f634
+LightGBM besar                    2afabcaf5c          2afabcaf5c
+baris latih diacak                373f76f634   (LightGBM kecil)
+
+versi awal fed557f674, versi baru 373f76f634, setelah dikembalikan fed557f674
+pengembalian sama dengan versi awal: ya, lamanya di bawah satu detik: ya

@@ -1,0 +1,23 @@
+rekaman 400, jenis 10, berkas asal 304
+
+fitur                         model               akurasi
+MFCC, 60 angka                regresi logistik      0.853
+MFCC, 60 angka                SVM                   0.882
+MFCC, 60 angka                random forest         0.838
+model terlatih, 768 angka     regresi logistik      0.998
+
+potongan satu detik, random forest
+dibagi acak per potongan      0.838
+dibagi menurut berkas asal    0.737
+
+derau setara daya suara (0 dB), 100 rekaman   bersih   berderau
+MFCC                                            0.81       0.09
+model terlatih                                  1.00       0.75
+MFCC, derau ikut dilatihkan                     0.72       0.63
+
+kekeliruan tersering MFCC dan SVM
+dog             dikira sneezing        5
+chainsaw        dikira helicopter      5
+crackling_fire  dikira clock_tick      4
+helicopter      dikira rain            3
+helicopter      dikira clock_tick      3

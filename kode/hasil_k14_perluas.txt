@@ -1,0 +1,20 @@
+pertanyaan 36, pasal 76
+
+pertanyaan yang dipakai             urutan 1  tiga teratas    MRR   membaik  memburuk
+kata asli                              0.444         0.694  0.606         0         0
+kata + 1 dokumen teratas               0.444         0.722  0.606         6         8
+kata + 3 dokumen teratas               0.250         0.750  0.508         6        15
+kata + 5 dokumen teratas               0.306         0.694  0.517        10        15
+kata + 3 dokumen dari vektor           0.194         0.722  0.464        12        20
+kata + dokumen yang benar              1.000         1.000  1.000        20         0
+vektor asli                            0.639         0.806  0.747         0         0
+vektor + 3 teratas, bobot 0.25         0.583         0.806  0.704         2         7
+vektor + 3 teratas, bobot 1.00         0.556         0.806  0.677         3        11
+gabungan kata dan vektor               0.583         0.917  0.745         0         0
+gabungan, keduanya diperluas           0.472         0.778  0.631         6        14
+
+kata tambahan dari tiga dokumen teratas
+paling tertolong, urutan 8 menjadi 3: Bolehkah data dikirim ke luar negeri?
+   + transfer, undang, melakukan, lainnya, menggunakan, kedua, digunakan
+paling dirugikan, urutan 4 menjadi 19: Bagaimana cara mengajukan hak saya sebagai pemilik data?
+   + wewenang, pa6al, tata, lembaga, keberatan, mengenai, diatur

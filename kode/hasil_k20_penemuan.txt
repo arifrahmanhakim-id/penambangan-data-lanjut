@@ -1,0 +1,13 @@
+contoh kecil, korelasi 0.36, parsial setelah kolom tengah dikendalikan 0.00
+
+baris    tautan benar ditemukan   tautan palsu   arah benar   arah terbalik
+  100               4.8 dari 7           0.06          2.8            2.38
+  300               6.8 dari 7           0.00          2.9            3.06
+ 1000               7.0 dari 7           0.02          3.6            0.74
+10000               7.0 dari 7           0.04          3.8            0.00
+
+10.000 baris, 85 uji
+usia -- olahraga; usia -> tekanan; olahraga -- berat; berat -> tekanan; tekanan -> obat; tekanan -> stroke; obat -- stroke
+
+kolom tekanan tidak tercatat
+tautan: usia-olahraga, usia-obat, usia-stroke, olahraga-berat, berat-obat, berat-stroke, obat-stroke

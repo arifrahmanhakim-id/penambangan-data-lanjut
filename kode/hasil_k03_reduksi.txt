@@ -1,0 +1,24 @@
+contoh kecil [1.8 0.2]
+jam lengkap di 12 stasiun 29317, korelasi rata-rata 0.879
+bagian keragaman [0.889 0.031 0.018 0.011 0.009]
+kumulatif        [0.889 0.921 0.939 0.95  0.958]
+
+komponen  keragaman data uji yang terjelaskan
+    1              0.891
+    2              0.920
+    3              0.938
+    5              0.956
+
+bobot komponen 1 dan 2
+Dingling         0.27   0.58
+Changping        0.28   0.54
+Huairou          0.28   0.30
+Shunyi           0.28   0.05
+Gucheng          0.29  -0.02
+Wanliu           0.29  -0.12
+Aotizhongxin     0.30  -0.13
+Guanyuan         0.30  -0.17
+Nongzhanguan     0.29  -0.20
+Dongsi           0.29  -0.23
+Tiantan          0.29  -0.25
+Wanshouxigong    0.29  -0.26

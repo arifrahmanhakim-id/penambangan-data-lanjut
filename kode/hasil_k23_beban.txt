@@ -1,0 +1,5 @@
+pengguna bersamaan   permintaan/detik   tengah (ms)   persentil 95 (ms)   gagal
+1                                 123             8                   9       0
+4                                 126            31                  43       0
+16                                101           129                 314       0
+64                                122           282                1391       0

@@ -1,0 +1,22 @@
+contoh kecil, dua penghitung {'A': 3, 'D': 1}
+kejadian 766079, barang berbeda 4619
+
+penghitung              batas   kekurangan terbesar          di atas batas   ditemukan             100 teratas
+        50              15021                  4895                      0           0                       3
+       200               3811                  3804                      1           1                      18
+      1000                765                   620                    182         182                      87
+
+barang terlaris, jendela 100,000 kejadian terakhir
+kotak seukuran   kotak disimpan   galat rata-rata   galat terbesar   batas teori
+             2               13             0.102            0.306         0.500
+             4               26             0.046            0.117         0.167
+             8               48             0.024            0.063         0.071
+            16               82             0.012            0.031         0.033
+
+laju barang terlaris per 1.000 kejadian, tiga cara mengingat
+kejadian ke-   sejak awal   jendela 100.000   luruh, paruh 30.000
+      150000         8.72              8.06                  8.17
+      300000         8.05              7.15                  6.47
+      450000         7.62              7.11                  6.85
+      600000         7.18              5.36                  5.28
+      750000         6.45              3.48                  3.64

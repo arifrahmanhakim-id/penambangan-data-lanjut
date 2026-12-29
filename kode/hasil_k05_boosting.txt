@@ -1,0 +1,20 @@
+tebakan awal 16.0, galat kuadrat rata-rata 25.67
+putaran 1: batas x <= 3, tebakan [13.5 13.5 13.5 18.5 18.5 18.5], galat 6.92
+putaran 2: batas x <= 3, tebakan [12.25 12.25 12.25 19.75 19.75 19.75], galat 2.23
+putaran 3: batas x <= 3, tebakan [11.62 11.62 11.62 20.38 20.38 20.38], galat 1.06
+putaran 4: batas x <= 4, tebakan [11.34 11.34 11.34 20.09 20.94 20.94], galat 0.58
+
+laju   pohon terbaik   log loss validasi   log loss latih   ROC-AUC validasi
+0.3          21             0.3328             0.3166           0.660
+0.1          62             0.3307             0.3150           0.669
+0.03        271             0.3301             0.3104           0.672
+
+laju 0.1   pohon   log loss latih   log loss validasi
+              10         0.3387           0.3395
+              25         0.3266           0.3325
+              50         0.3180           0.3308
+             100         0.3064           0.3311
+             200         0.2879           0.3326
+             400         0.2577           0.3368
+             700         0.2212           0.3437
+            1000         0.1923           0.3512

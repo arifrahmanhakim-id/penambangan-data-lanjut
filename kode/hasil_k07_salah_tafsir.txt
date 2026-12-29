@@ -1,0 +1,10 @@
+dunia buatan, pengaruh sebenarnya -0.30 hari per obat
+kemiringan nilai SHAP terhadap obat   +0.49
+akibat menambah obat dari 5 menjadi 7 -0.60
+perkiraan model untuk perubahan itu   +1.13
+
+lima model dari data latih yang diundi ulang
+korelasi peringkat peluang antarmodel      0.856
+korelasi peringkat kepentingan keseluruhan 0.978
+alasan terbesar sama untuk satu pasien     0.671
+tiga alasan teratas sama persis            0.256

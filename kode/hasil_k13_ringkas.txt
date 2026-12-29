@@ -1,0 +1,12 @@
+artikel 60, kalimat isi tengah 25, panjang acuan tengah 59 kata
+
+pemilih tiga kalimat              ROUGE-1  ROUGE-2   kata   kemiripan antarkalimat
+tiga kalimat acak                   0.207    0.040     59        0.840
+tiga kalimat pertama                0.255    0.059     62        0.855
+terpanjang                          0.224    0.040    103        0.846
+TextRank, kata yang sama            0.257    0.053     85        0.863
+terdekat ke rata-rata vektor        0.223    0.047     53        0.884
+terdekat, dibuat beragam            0.227    0.048     55        0.879
+dipilih dengan melihat acuan        0.372    0.099     66        0.850
+
+selisih ROUGE-1 vektor terhadap kalimat pertama -0.033, selang 95% [-0.058; -0.007]

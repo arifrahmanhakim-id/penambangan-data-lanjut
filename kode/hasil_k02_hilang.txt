@@ -1,0 +1,7 @@
+galat mutlak rata-rata PM2.5
+cara                     terpencar   celah 6 jam  celah 48 jam
+rata-rata stasiun             59.6          59.6          57.3
+nilai terakhir                10.9          23.8          57.0
+garis lurus                    7.1          14.8          40.2
+stasiun tetangga              16.0          16.5          16.1
+nilai diuji {'terpencar': 20490, 'celah 6 jam': 17263, 'celah 48 jam': 18223}
